@@ -2,7 +2,7 @@
 
 用公开文献、低成本仿真和可推翻的假设，判断电子信息工程问题是否值得继续投入。AutoResearchClaw 负责文献客户端、证据综合、候选工作坊与阶段状态；Codex 接入模型、实现实验、调试并整理证据。项目按轮运行。长期 SCI 二区及以上定位只用于规划，本轮交付是研究判断与可复现记录。
 
-**首轮结果：相同干扰占空比和总能量下，时间分布明显影响中位数 Welch 背景谱估计。** 在 128 条独立测试记录上，单点分散条件比连续块条件多出 3.882 dB 的平均绝对谱误差。已知受污染窗比例的解释已有文献基础，下一轮优先对照已有修正，并检验混合信号中能否观测到这一指标。[结论与结果图](docs/round-01.md)
+**相同干扰占空比和总能量下，时间分布明显影响中位数 Welch 背景谱估计。** 在 128 条独立测试记录上，单点分散条件比连续块条件多出 3.882 dB 的平均绝对谱误差。已知受污染窗比例的解释已有文献基础，下一轮优先对照已有修正，并检验混合信号中能否观测到这一指标。[结论与结果图](docs/round-01.md)
 
 |状态|可检查的交付|
 |---|---|
@@ -18,12 +18,13 @@
 ```powershell
 $pythonExe = ".\.venv\Scripts\python.exe"
 & $pythonExe scripts/analyze.py results/pilot-01
+& $pythonExe scripts/verify_spectrum.py results/pilot-01
 & $pythonExe scripts/pilot.py runs/replay-01
 & $pythonExe scripts/analyze.py runs/replay-01 --plot runs/replay-01/geometry.png
 Get-FileHash results/pilot-01/records.csv, runs/replay-01/records.csv
 ```
 
-第一行分析命令从原始表重新拟合、计算与对账。后两条 Python 命令从种子重新生成全套实验并绘图。用新目录保存每次运行。实验入口有 180 秒计算预算并记录终止状态。按 Ctrl+C 停止前台运行，已生成的部分输出随原目录保留；只采信 `run.json` 中的完成状态与可复算汇总。
+分析命令从原始表重新拟合并对账，verify_spectrum 用显式 FFT 和秩统计量独立重算示例谱。后两条 Python 命令从种子重新生成全套实验并绘图。用新目录保存每次运行。实验入口有 180 秒计算预算并记录终止状态。按 Ctrl+C 停止前台运行，已生成的部分输出随原目录保留；只采信 `run.json` 中的完成状态与可复算汇总。[干净克隆复现记录](evidence/clean-checkout.json)
 
 ## 重建环境
 

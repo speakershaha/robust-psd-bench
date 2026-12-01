@@ -1,0 +1,11 @@
+{
+  "seed": 30000,
+  "condition_count": 9,
+  "methods": [
+    "mean",
+    "median"
+  ],
+  "max_relative_spectral_difference": 3.1086244689504383e-15,
+  "max_abs_mae_difference_db": 2.4424906541753444e-15,
+  "verified": true
+}

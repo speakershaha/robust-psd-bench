@@ -1,0 +1,63 @@
+{
+  "source": "private GitHub clone, independent venv and upstream checkout, same machine and package cache",
+  "revision": "78d0d94dfc16009f279d9f1b1683e45207be6c8c",
+  "upstream": "be4ba4755bf1b52220f25e13b2293b5956590070",
+  "checks": [
+    "setup.ps1 -WithAcp",
+    "pip check",
+    "researchclaw validate",
+    "analyze original",
+    "regenerate CPU pilot",
+    "analyze replay and draw",
+    "five file SHA-256 comparisons",
+    "git status clean"
+  ],
+  "run": {
+    "stage": "EXPERIMENT_RUN",
+    "states": [
+      "running",
+      "done"
+    ],
+    "commit": "78d0d94dfc16009f279d9f1b1683e45207be6c8c",
+    "config_sha256": "9382597fa1654b9dd28dff60b131c6d3faff03ce436fdfa8dfe2796e16487080",
+    "python": "3.12.14",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "gpu_used": false,
+    "bootstrap_seed": 87421,
+    "wall_seconds": 4.187,
+    "cpu_seconds": 3.8281
+  },
+  "files": [
+    {
+      "file": "records.csv",
+      "original": "e622c34b6c233c43582696add7f4fead19f93c9eef85473c512841450938c74b",
+      "from_github": "e622c34b6c233c43582696add7f4fead19f93c9eef85473c512841450938c74b",
+      "regenerated": "e622c34b6c233c43582696add7f4fead19f93c9eef85473c512841450938c74b"
+    },
+    {
+      "file": "summary.json",
+      "original": "50f8361d6d80ce6c3a54022b95a78c2ee96d1b18a22fe7619824a4170eeeb5fd",
+      "from_github": "50f8361d6d80ce6c3a54022b95a78c2ee96d1b18a22fe7619824a4170eeeb5fd",
+      "regenerated": "50f8361d6d80ce6c3a54022b95a78c2ee96d1b18a22fe7619824a4170eeeb5fd"
+    },
+    {
+      "file": "locked_model.json",
+      "original": "ec0e5a99ee7359d7cc6ba8d766c21d6ace1d0eea46a612d450171f5d59c230b4",
+      "from_github": "ec0e5a99ee7359d7cc6ba8d766c21d6ace1d0eea46a612d450171f5d59c230b4",
+      "regenerated": "ec0e5a99ee7359d7cc6ba8d766c21d6ace1d0eea46a612d450171f5d59c230b4"
+    },
+    {
+      "file": "example_spectra.npz",
+      "original": "98097e68b1e26fce8f5770aa37d0d91f5dc57317b32d5ec0692cc098208de6ef",
+      "from_github": "98097e68b1e26fce8f5770aa37d0d91f5dc57317b32d5ec0692cc098208de6ef",
+      "regenerated": "98097e68b1e26fce8f5770aa37d0d91f5dc57317b32d5ec0692cc098208de6ef"
+    },
+    {
+      "file": "geometry.png",
+      "original": "ef876ee35269cf687f0d957e065f8660aa0696ff5f080a34e07c2fc51c2042da",
+      "from_github": "ef876ee35269cf687f0d957e065f8660aa0696ff5f080a34e07c2fc51c2042da",
+      "regenerated": "ef876ee35269cf687f0d957e065f8660aa0696ff5f080a34e07c2fc51c2042da"
+    }
+  ]
+}

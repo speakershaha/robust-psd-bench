@@ -1,0 +1,10 @@
+{
+  "clock": "Windows filesystem UTC timestamps of original files",
+  "preregistered_commit": "5947c0abd8bd4388002f9911e3ac67bb3308db38",
+  "preregistered_commit_time": "2026-12-01T20:03:39+08:00",
+  "source_commit": "92a91a9262234b15d8fa7a174f299616f0dedd64",
+  "run_manifest_created_utc": "2026-12-01T12:08:33.0121604Z",
+  "model_lock_written_utc": "2026-12-01T12:08:34.2267219Z",
+  "observations_finished_utc": "2026-12-01T12:08:37.2092886Z",
+  "run_manifest_finalized_utc": "2026-12-01T12:08:37.2252042Z"
+}

@@ -1,0 +1,10 @@
+Attempt 1 (local pnpm, no fetch retries)
+[23] The operation was aborted due to timeout
+This error happened while installing the dependencies of @agentclientprotocol/codex-acp@1.1.5
+ at @openai/codex@0.144.6
+TimeoutError: The operation was aborted due to timeout
+Attempt 2 (skip optional binary, reuse CODEX_PATH)
++ @agentclientprotocol/codex-acp 1.1.5 (2.12.1 is available)
++ acpx 0.23.0
+optionalDependencies: skipped
+Done in 1m 0.5s using pnpm v11.25.0

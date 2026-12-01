@@ -28,3 +28,5 @@
 8. `"Debiasing Welch’s method" Guillaumin Astfalck Sykulski arxiv finite sample taper convolution 2024 doi spectral curvature`
 
 只把能定位到正文的技术论断用于筛选。通用索引采用排名截断，未返回总体命中数。继续判断独立贡献时，优先追溯 C 的式 (4.12)、D 的固定秩与混合秩基线，并搜索窗口污染占比和间歇占空比分离的实验。
+
+本机的 arXiv 标题检索返回 4 行（3 式，各自为 1、1、2 行）；Crossref 的题名/书目检索返回 15 行。两源返回集有重叠，且含低相关题名，这些行不等于纳入论文数。OpenAlex 首式被限流，另外两式随即停止。精确语法、数据库返回的原始排名与调阅日期见[查询配置](../config/queries.json)、[arXiv 记录](../evidence/arxiv-01)、[Crossref 记录](../evidence/crossref-01)与[限流记录](../evidence/openalex-01/provider.log)。

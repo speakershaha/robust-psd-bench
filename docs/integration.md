@@ -22,7 +22,7 @@ README 描述 23 阶段流程、多源文献检索、可经 acpx 使用 Codex �
 
 1. 机器没有 gh，GitHub 连接器可读取当前身份，工具目录没有新建仓库动作。Git Credential Manager 已有同一账号，GitHub /user 的账号标识与连接器一致。使用官方 REST 接口检查目标名、创建个人私库，返回 HTTP 201 和 private=true，随后通过 HTTPS Git 正常推送。凭据只在进程内交给 GitHub，从未打印或提交。无需重新登录。
 2. 原生 ACP 首次预检找不到 acpx。[失败原件](../evidence/acp-preflight.txt) 本项目核查并锁定 acpx 0.23.0 与 codex-acp 1.1.5。首次本地安装在适配器间接依赖的可选 Codex 二进制下载时超时。检查适配器 README 后，用一次有依据的重试跳过可选依赖，指定已有登录态的 CODEX_PATH，安装与真实连接均成功。上游调用固定使用 `--ttl 0`，本版 acpx 把它解释为无限空闲期，因此脚本显式关闭本次会话。常规工作坊的临时 exec 也在返回后结束。安装日志保存在忽略目录 `.local/acp-install*.log`。
-3. **受阻**：OpenAlex 匿名请求 HTTP 429；Retry-After 为 42,694 秒。立即停止这个源，保留原始故障，用 arXiv、Crossref 继续。恢复可在服务给出的时间后用新的输出目录再试这一源。[限流日志](../evidence/openalex-01/provider.log)
+3. **受阻**　OpenAlex 匿名请求 HTTP 429；Retry-After 为 42,694 秒。立即停止这个源，保留原始故障，用 arXiv、Crossref 继续。恢复可在服务给出的时间后用新的输出目录再试这一源。[限流日志](../evidence/openalex-01/provider.log)
 4. 直接 DOI 核验 4 条中 3 条得到 verified；会议文献 B 的直接查找返回空，原因未细分。Crossref 按完整题名重新检索后，在第一条得到同一 DOI、作者和年份，与 arXiv v2 的发表信息吻合。两次记录均保留。[直接核验](../evidence/doi-01/crossref.jsonl) · [题名核验](../evidence/crossref-01/crossref-1.json)
 5. 数值实验首次运行与复现均成功。没有失败种子、丢弃行或测试集调参。系统工具探测时的 Windows Store Python 占位符不适于建环境，改用了随桌面应用安装的 CPython 3.12.14。首次项目源码 Git pack 42,909,056 字节，pip 日志显示主要新下载运行时 wheel 的标示大小合计约 73.23 MB；构建依赖、元数据和 ACP 传输未独立计量。依赖装在项目目录，系统包管理器可以复用下载缓存。
 
