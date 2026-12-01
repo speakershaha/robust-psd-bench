@@ -1,0 +1,21 @@
+{
+  "utc": "2026-12-01T12:10:34.056844+00:00",
+  "database": "arxiv",
+  "query": "ti:\"Universal Truncated Order Statistics Filtering\"",
+  "limit": 5,
+  "error": null,
+  "results": [
+    {
+      "title": "Power Spectral Density Estimation via Universal Truncated Order Statistics Filtering",
+      "authors": [
+        "David Campos Anchieta",
+        "John R. Buck"
+      ],
+      "year": 2025,
+      "doi": "",
+      "url": "https://arxiv.org/abs/2509.16359",
+      "id": "arxiv-2509.16359",
+      "rank": 1
+    }
+  ]
+}

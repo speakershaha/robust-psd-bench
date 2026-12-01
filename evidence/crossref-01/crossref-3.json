@@ -1,0 +1,58 @@
+{
+  "utc": "2026-12-01T12:10:41.342717+00:00",
+  "database": "crossref",
+  "query": "median Welch power spectrum overlapping segments transient impulsive noise",
+  "limit": 5,
+  "error": null,
+  "results": [
+    {
+      "title": "Adaptive two-pass median filter to remove impulsive noise",
+      "doi": "10.1109/icip.2002.1038148",
+      "url": "https://doi.org/10.1109/icip.2002.1038148",
+      "year": null,
+      "authors": [
+        "Xiaoyin Xu",
+        "E.L. Miller"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "On the robustified median filter for the reduction of impulsive noise in digital images",
+      "doi": "10.1063/1.4904674",
+      "url": "https://doi.org/10.1063/1.4904674",
+      "year": 2014,
+      "authors": [
+        "Bogdan Smolka"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Kendall’s Tau Based Robust Spectrum Sensing Under Colored Gaussian Noise With Impulsive Interference_supp1-3725727.pdf",
+      "doi": "10.1109/jsen.2026.3725727/mm1",
+      "url": "https://doi.org/10.1109/jsen.2026.3725727/mm1",
+      "year": null,
+      "authors": [
+        "Weichao Xu"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Hybrid median-nulling scheme for impulsive noise mitigation in OFDM transmission",
+      "doi": "10.1109/icase.2015.7489518",
+      "url": "https://doi.org/10.1109/icase.2015.7489518",
+      "year": 2015,
+      "authors": [
+        "Zehra Ali"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "Supplemental Information 4: Noise Power Spectrum",
+      "doi": "10.7717/peerj.19516/supp-4",
+      "url": "https://doi.org/10.7717/peerj.19516/supp-4",
+      "year": null,
+      "authors": [],
+      "rank": 5
+    }
+  ]
+}

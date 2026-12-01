@@ -1,0 +1,48 @@
+usage: researchclaw run [-h] [--topic TOPIC] [--config CONFIG]
+                        [--output OUTPUT] [--from-stage FROM_STAGE]
+                        [--to-stage TO_STAGE] [--auto-approve]
+                        [--incremental-experiment]
+                        [--mode {full-auto,gate-only,checkpoint,step-by-step,co-pilot,express,thorough,learning}]
+                        [--skip-preflight] [--resume]
+                        [--skip-noncritical-stage] [--no-graceful-degradation]
+                        [--interventions INTERVENTIONS] [--profile PROFILE]
+
+options:
+  -h, --help            show this help message and exit
+  --topic TOPIC, -t TOPIC
+                        Override research topic
+  --config CONFIG, -c CONFIG
+                        Config file (default: auto-detect config.arc.yaml or
+                        config.yaml)
+  --output OUTPUT, -o OUTPUT
+                        Output directory
+  --from-stage FROM_STAGE
+                        Start from a specific stage (e.g. PAPER_OUTLINE)
+  --to-stage TO_STAGE   Stop after this stage completes (e.g.
+                        EXPERIMENT_DESIGN)
+  --auto-approve        Auto-approve gate stages
+  --incremental-experiment
+                        Enable non-destructive Stage 12 re-entry for hep-ph
+                        collider runs: snapshot the existing
+                        collider_workspace, treat the new collider_plan.md as
+                        a delta, and merge new results.json into the prior
+                        one. Use with --from-stage CODE_GENERATION or --from-
+                        stage EXPERIMENT_RUN.
+  --mode {full-auto,gate-only,checkpoint,step-by-step,co-pilot,express,thorough,learning}, -m {full-auto,gate-only,checkpoint,step-by-step,co-pilot,express,thorough,learning}
+                        HITL intervention mode (overrides config)
+  --skip-preflight      Skip LLM preflight check
+  --resume              Resume from last checkpoint
+  --skip-noncritical-stage
+                        Skip noncritical stages on failure instead of aborting
+  --no-graceful-degradation
+                        Disable graceful degradation: fail pipeline on quality
+                        gate failure
+  --interventions INTERVENTIONS
+                        Path to scripted HITL interventions JSON file
+  --profile PROFILE, -p PROFILE
+                        Domain profile id to deploy (e.g. hep_ph, ml_vision).
+                        The profile supplies config-level defaults
+                        (experiment.mode, export.target_conference,
+                        pip_packages, ...) and forces the domain adapter. Run
+                        `researchclaw profile list` to see available profiles.
+                        Overrides project.profile.

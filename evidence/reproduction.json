@@ -1,0 +1,44 @@
+{
+  "replay": {
+    "stage": "EXPERIMENT_RUN",
+    "states": [
+      "running",
+      "done"
+    ],
+    "commit": "92a91a9262234b15d8fa7a174f299616f0dedd64",
+    "config_sha256": "9382597fa1654b9dd28dff60b131c6d3faff03ce436fdfa8dfe2796e16487080",
+    "python": "3.12.14",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "gpu_used": false,
+    "bootstrap_seed": 87421,
+    "wall_seconds": 2.063,
+    "cpu_seconds": 1.9375
+  },
+  "files": [
+    {
+      "file": "records.csv",
+      "original_sha256": "e622c34b6c233c43582696add7f4fead19f93c9eef85473c512841450938c74b",
+      "replay_sha256": "e622c34b6c233c43582696add7f4fead19f93c9eef85473c512841450938c74b",
+      "identical": true
+    },
+    {
+      "file": "summary.json",
+      "original_sha256": "50f8361d6d80ce6c3a54022b95a78c2ee96d1b18a22fe7619824a4170eeeb5fd",
+      "replay_sha256": "50f8361d6d80ce6c3a54022b95a78c2ee96d1b18a22fe7619824a4170eeeb5fd",
+      "identical": true
+    },
+    {
+      "file": "locked_model.json",
+      "original_sha256": "ec0e5a99ee7359d7cc6ba8d766c21d6ace1d0eea46a612d450171f5d59c230b4",
+      "replay_sha256": "ec0e5a99ee7359d7cc6ba8d766c21d6ace1d0eea46a612d450171f5d59c230b4",
+      "identical": true
+    },
+    {
+      "file": "example_spectra.npz",
+      "original_sha256": "98097e68b1e26fce8f5770aa37d0d91f5dc57317b32d5ec0692cc098208de6ef",
+      "replay_sha256": "98097e68b1e26fce8f5770aa37d0d91f5dc57317b32d5ec0692cc098208de6ef",
+      "identical": true
+    }
+  ]
+}

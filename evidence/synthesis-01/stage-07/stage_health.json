@@ -1,0 +1,9 @@
+{
+  "stage_id": "07-synthesis",
+  "run_id": "synthesis-01",
+  "duration_sec": 57.38,
+  "status": "done",
+  "artifacts_count": 1,
+  "error": null,
+  "timestamp": "2026-12-01T12:19:24+00:00"
+}

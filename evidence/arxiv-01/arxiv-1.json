@@ -1,0 +1,21 @@
+{
+  "utc": "2026-12-01T12:10:30.486862+00:00",
+  "database": "arxiv",
+  "query": "ti:\"Welch Method\" AND ti:\"Sample Percentiles\"",
+  "limit": 5,
+  "error": null,
+  "results": [
+    {
+      "title": "Statistical Properties of a Modified Welch Method That Uses Sample Percentiles",
+      "authors": [
+        "Felix Schwock",
+        "Shima Abadi"
+      ],
+      "year": 2020,
+      "doi": "10.1109/ICASSP39728.2021.9415074",
+      "url": "https://arxiv.org/abs/2010.11444",
+      "id": "arxiv-2010.11444",
+      "rank": 1
+    }
+  ]
+}

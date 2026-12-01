@@ -1,0 +1,84 @@
+{
+  "record_counts": {
+    "train": 48,
+    "validation": 32,
+    "test": 128
+  },
+  "rows": 1632,
+  "test_conditions": [
+    {
+      "length": 0,
+      "median_mae_db": 0.6247220164688235,
+      "mean_mae_db": 0.4446322981860875,
+      "median_signed_db": -0.05899276149534184,
+      "mean_signed_db": -0.030395208622898278
+    },
+    {
+      "length": 1,
+      "median_mae_db": 4.5442682945915145,
+      "mean_mae_db": 4.752878319826712,
+      "median_signed_db": 4.5442682945915145,
+      "mean_signed_db": 4.752878319826712
+    },
+    {
+      "length": 4,
+      "median_mae_db": 3.999855743662252,
+      "mean_mae_db": 4.711553911980248,
+      "median_signed_db": 3.999855743662252,
+      "mean_signed_db": 4.711553911980248
+    },
+    {
+      "length": 8,
+      "median_mae_db": 3.1409328291443446,
+      "mean_mae_db": 4.698123614070216,
+      "median_signed_db": 3.140794553323842,
+      "mean_signed_db": 4.698123614070216
+    },
+    {
+      "length": 16,
+      "median_mae_db": 1.9109785261136378,
+      "mean_mae_db": 4.694374231707505,
+      "median_signed_db": 1.9033123008723194,
+      "mean_signed_db": 4.694374231707505
+    },
+    {
+      "length": 32,
+      "median_mae_db": 1.1319705960421906,
+      "mean_mae_db": 4.602899929644812,
+      "median_signed_db": 1.0509165625652233,
+      "mean_signed_db": 4.602843888323232
+    },
+    {
+      "length": 64,
+      "median_mae_db": 0.8000711154545632,
+      "mean_mae_db": 4.556852730912997,
+      "median_signed_db": 0.5787742308705659,
+      "mean_signed_db": 4.5567641968663
+    },
+    {
+      "length": 128,
+      "median_mae_db": 0.6962849149683643,
+      "mean_mae_db": 4.482007721677485,
+      "median_signed_db": 0.3520156128782804,
+      "mean_signed_db": 4.481125313138798
+    },
+    {
+      "length": 256,
+      "median_mae_db": 0.6619831153396669,
+      "mean_mae_db": 4.413278731370074,
+      "median_signed_db": 0.24489264209402845,
+      "mean_signed_db": 4.411914486650629
+    }
+  ],
+  "paired_gap_db": 3.8822851792518485,
+  "paired_bootstrap_95_db": [
+    3.8588739563219585,
+    3.9057282437279053
+  ],
+  "clean_bias_check": true,
+  "continue_geometry": true,
+  "unseen_baseline_mae_db": 1.2361758844598694,
+  "unseen_diagnostic_mae_db": 0.1244498382194143,
+  "unseen_gain_db": 1.111726046240455,
+  "continue_diagnostic": true
+}

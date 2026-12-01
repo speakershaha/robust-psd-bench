@@ -1,0 +1,17 @@
+[
+  {
+    "openalex": "Welch method sample percentiles spectral estimation",
+    "arxiv": "ti:\"Welch Method\" AND ti:\"Sample Percentiles\"",
+    "crossref": "Statistical Properties of a Modified Welch Method That Uses Sample Percentiles"
+  },
+  {
+    "openalex": "power spectral density estimation universal truncated order statistics filtering",
+    "arxiv": "ti:\"Universal Truncated Order Statistics Filtering\"",
+    "crossref": "Power spectral density estimation via universal truncated order statistics filtering"
+  },
+  {
+    "openalex": "median Welch power spectrum glitches overlapping segments FINDCHIRP",
+    "arxiv": "ti:\"FINDCHIRP\"",
+    "crossref": "median Welch power spectrum overlapping segments transient impulsive noise"
+  }
+]

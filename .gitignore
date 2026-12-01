@@ -20,4 +20,19 @@ artifacts/
 runs/
 outputs/
 config.local.*
+.codex/
+.claude/
+.ssh/
+.git-credentials
+.netrc
+_netrc
+auth.json
+credentials.json
+config.yaml
+config.arc.yaml
+node_modules/
+*.h5
+*.hdf5
+*.ckpt
+*.gguf
 

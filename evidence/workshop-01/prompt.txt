@@ -1,0 +1,20 @@
+You are a research advisor helping generate novel research ideas. Return a JSON array of idea objects.
+
+Based on the following research synthesis, generate 2 novel research idea candidates.
+
+## Research Synthesis
+本轮是可行性筛选。Allen 等（2012，FINDCHIRP 第 VI 节、附录 B）用经过有限样本修正的逐频中位数与奇偶窗分组处理中断噪声。Schwock 与 Abadi（ICASSP 2021，第 3–4 节）推导 Welch 百分位谱的偏差、方差和等效独立窗数，仿真包括 50% 重叠 Hann 白噪声。Campos Anchieta 与 Buck（JASA 2026，对照 arXiv:2509.16359v1 第 IV 节）比较固定秩和在线自适应秩，研究异常周期图概率变化并展示水听器记录。以上均为已知工作。
+拟比较的两个边界是 (a) 同一批干扰样本、相同能量与总占空比、改变时域分块长度后的中位数谱误差，窗受污染比例能否解释变化；(b) 短有色噪声记录、高重叠时，依据等效窗数给出的中位数谱点态区间能否保持覆盖率。只围绕这两项各提出一个具体可否证的问题。
+
+补充的最近邻证据：Schwock 的华盛顿大学 2021 硕士论文第 4.5 节、图 4.7 已按受污染周期图比例修正分位数偏差。将时域占空比与受污染窗数区分并非新概念。Astfalck 等（Biometrika 2024，第 2 节定理 1 与注 1）说明有限窗长会平滑有色背景的谱；覆盖率问题需要区分真实谱与窗卷积目标。
+
+
+
+For each idea, provide:
+- title: A concise title
+- description: 2-3 sentence description
+- baselines: Suggested baseline methods
+- keywords: Key technical terms
+
+Return as a JSON array of objects.
+Use only the supplied evidence. Do not use tools. Answer in Chinese. Output exactly two items as valid JSON with only title, description, baselines, keywords. Do not report measured results, scores or approvals.

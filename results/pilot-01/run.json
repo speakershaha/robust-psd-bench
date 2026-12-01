@@ -1,0 +1,16 @@
+{
+  "stage": "EXPERIMENT_RUN",
+  "states": [
+    "running",
+    "done"
+  ],
+  "commit": "92a91a9262234b15d8fa7a174f299616f0dedd64",
+  "config_sha256": "9382597fa1654b9dd28dff60b131c6d3faff03ce436fdfa8dfe2796e16487080",
+  "python": "3.12.14",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "gpu_used": false,
+  "bootstrap_seed": 87421,
+  "wall_seconds": 4.25,
+  "cpu_seconds": 4.0
+}

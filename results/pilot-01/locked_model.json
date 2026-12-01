@@ -1,0 +1,33 @@
+{
+  "duty_only": 2.3958503352458185,
+  "candidates": [
+    {
+      "threshold": 0,
+      "key": "fraction_0",
+      "intercept": 0.20321526382593885,
+      "slope": 4.018502094529527,
+      "validation_mae_db": 0.240659618926988
+    },
+    {
+      "threshold": 0.25,
+      "key": "fraction_1",
+      "intercept": 0.3630604138068695,
+      "slope": 4.281346094463981,
+      "validation_mae_db": 0.11342908896672099
+    },
+    {
+      "threshold": 1,
+      "key": "fraction_2",
+      "intercept": 0.26666313982867096,
+      "slope": 5.80792177425713,
+      "validation_mae_db": 0.18350087918077146
+    }
+  ],
+  "selected": {
+    "threshold": 0.25,
+    "key": "fraction_1",
+    "intercept": 0.3630604138068695,
+    "slope": 4.281346094463981,
+    "validation_mae_db": 0.11342908896672099
+  }
+}

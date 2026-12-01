@@ -1,0 +1,7 @@
+{
+  "transport": "researchclaw.llm.acp_client.ACPClient",
+  "preflight": true,
+  "reply_verified": true,
+  "reply": "RECORD",
+  "seconds": 33.703
+}

@@ -1,1 +1,3 @@
 * text=auto eol=lf
+results/pilot-01/* -text
+results/pilot-01/*.json whitespace=cr-at-eol

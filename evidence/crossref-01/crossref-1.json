@@ -1,0 +1,56 @@
+{
+  "utc": "2026-12-01T12:10:32.714122+00:00",
+  "database": "crossref",
+  "query": "Statistical Properties of a Modified Welch Method That Uses Sample Percentiles",
+  "limit": 5,
+  "error": null,
+  "results": [
+    {
+      "title": "Statistical Properties of a Modified Welch Method That Uses Sample Percentiles",
+      "doi": "10.1109/icassp39728.2021.9415074",
+      "url": "https://doi.org/10.1109/icassp39728.2021.9415074",
+      "year": 2021,
+      "authors": [
+        "Felix Schwock",
+        "Shima Abadi"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Analytical Uses of Sample Surveys",
+      "doi": "10.1002/0471725196.ch2",
+      "url": "https://doi.org/10.1002/0471725196.ch2",
+      "year": 1987,
+      "authors": [],
+      "rank": 2
+    },
+    {
+      "title": "Percentiles.",
+      "doi": "10.1037/13379-004",
+      "url": "https://doi.org/10.1037/13379-004",
+      "year": null,
+      "authors": [
+        "Helen M. Walker"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Unpacking student growth percentiles",
+      "doi": "10.17077/etd.jviwgs6q",
+      "url": "https://doi.org/10.17077/etd.jviwgs6q",
+      "year": null,
+      "authors": [
+        "Katherine Elizabeth Castellano"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "Tables for GLD Fits",
+      "doi": "10.1201/9781420038040.axd",
+      "url": "https://doi.org/10.1201/9781420038040.axd",
+      "year": 2000,
+      "authors": [],
+      "rank": 5
+    }
+  ]
+}

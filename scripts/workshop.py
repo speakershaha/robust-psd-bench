@@ -12,8 +12,9 @@ from researchclaw.hitl.workshops.idea import IdeaWorkshop
 
 
 class SubscriptionChat:
-    def __init__(self, out):
+    def __init__(self, out, count):
         self.out = out
+        self.count = count
 
     def chat(self, messages):
         cli = shutil.which("codex")
@@ -27,7 +28,7 @@ class SubscriptionChat:
             raise RuntimeError("An active ChatGPT login is required")
         prompt = "\n\n".join(m["content"] for m in messages)
         prompt += ("\nUse only the supplied evidence. Do not use tools. Answer in Chinese. "
-                   "Output exactly two items as valid JSON with only title, description, baselines, keywords. "
+                   f"Output exactly {self.count} items as valid JSON with only title, description, baselines, keywords. "
                    "Do not report measured results, scores or approvals.")
         (self.out / "prompt.txt").write_text(prompt, encoding="utf-8")
         with tempfile.TemporaryDirectory() as tmp:
@@ -53,8 +54,10 @@ class SubscriptionChat:
         (self.out / "reply.txt").write_text(raw, encoding="utf-8")
         ideas = json.loads(raw)
         fields = {"title", "description", "baselines", "keywords"}
-        if (not isinstance(ideas, list) or len(ideas) != 2 or
+        if (not isinstance(ideas, list) or len(ideas) != self.count or
                 any(not isinstance(x, dict) or set(x) != fields or not x["title"] or not x["description"]
+                    or not all(isinstance(x[k], list) and all(isinstance(v, str) for v in x[k])
+                               for k in ("baselines", "keywords"))
                     for x in ideas)):
             raise ValueError("Unexpected response shape")
         return raw
@@ -63,12 +66,18 @@ class SubscriptionChat:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("output", type=Path)
+    parser.add_argument("--brief", type=Path, default=Path("docs/evidence-brief.md"),
+                        help="verified evidence and scope, up to 3000 characters")
+    parser.add_argument("--count", type=int, choices=range(1, 11), default=2)
     args = parser.parse_args()
+    brief = args.brief.read_text(encoding="utf-8").strip()
+    if not brief or len(brief) > 3000:
+        parser.error("Supply a non-empty brief of up to 3000 characters (upstream limit)")
     args.output.mkdir(parents=True, exist_ok=False)
-    workshop = IdeaWorkshop(args.output, llm_client=SubscriptionChat(args.output))
-    ideas = workshop.brainstorm(Path("docs/evidence-brief.md").read_text(encoding="utf-8"), num_ideas=2)
-    if len(ideas) != 2 or any(x.human_approved for x in ideas):
-        raise SystemExit("Upstream workshop returned no validated pair of ideas")
+    workshop = IdeaWorkshop(args.output, llm_client=SubscriptionChat(args.output, args.count))
+    ideas = workshop.brainstorm(brief, num_ideas=args.count)
+    if len(ideas) != args.count or any(x.human_approved for x in ideas):
+        raise SystemExit("Upstream workshop did not return the requested validated candidate set")
     workshop.save()
-    print("Saved 2 AI proposals. Human approvals: 0.")
+    print(f"Saved {len(ideas)} AI proposals. Human approvals: 0.")
 

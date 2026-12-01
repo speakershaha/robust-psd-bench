@@ -1,0 +1,1 @@
+(False, 'acpx not found. Install it: npm install -g acpx  or set llm.acp.acpx_command in config.')

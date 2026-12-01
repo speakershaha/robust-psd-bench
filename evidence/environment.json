@@ -1,0 +1,12 @@
+{
+    "os":  "Windows 11 x64",
+    "cpu":  "Intel(R) Core(TM) Ultra 9 275HX",
+    "cores":  24,
+    "logical":  24,
+    "gpu":  "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 12227 MiB, 572.84",
+    "python":  "3.12.14",
+    "numpy":  "2.5.5",
+    "scipy":  "1.18.1",
+    "git":  "git version 2.56.0.windows.4",
+    "observed_utc":  "2026-12-01T12:12:02.5271728Z"
+}

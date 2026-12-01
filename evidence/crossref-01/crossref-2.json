@@ -1,0 +1,63 @@
+{
+  "utc": "2026-12-01T12:10:37.176219+00:00",
+  "database": "crossref",
+  "query": "Power spectral density estimation via universal truncated order statistics filtering",
+  "limit": 5,
+  "error": null,
+  "results": [
+    {
+      "title": "Power spectral density estimation via universal truncated order statistics filtering",
+      "doi": "10.1121/10.0042444",
+      "url": "https://doi.org/10.1121/10.0042444",
+      "year": 2026,
+      "authors": [
+        "David Campos Anchieta",
+        "John R. Buck"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Power spectral density estimation via universal order statistics filtering",
+      "doi": "10.62791/20463",
+      "url": "https://doi.org/10.62791/20463",
+      "year": null,
+      "authors": [
+        "David Campos Anchieta"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "An adaptive blend of truncated order statistics filters for power spectral density estimation",
+      "doi": "10.1121/10.0038259",
+      "url": "https://doi.org/10.1121/10.0038259",
+      "year": 2025,
+      "authors": [
+        "David C. Anchieta",
+        "John R. Buck"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Robust Power Spectral Density Estimation With a Truncated Linear Order Statistics Filter",
+      "doi": "10.1109/joe.2024.3463700",
+      "url": "https://doi.org/10.1109/joe.2024.3463700",
+      "year": 2025,
+      "authors": [
+        "David Campos Anchieta",
+        "John R. Buck"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "Robust power spectral density estimation via a performance-weighted blend of order statistics",
+      "doi": "10.1121/2.0001849",
+      "url": "https://doi.org/10.1121/2.0001849",
+      "year": 2023,
+      "authors": [
+        "David Campos Anchieta",
+        "John R. Buck"
+      ],
+      "rank": 5
+    }
+  ]
+}

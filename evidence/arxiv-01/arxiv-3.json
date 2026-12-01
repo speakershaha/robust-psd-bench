@@ -1,0 +1,37 @@
+{
+  "utc": "2026-12-01T12:10:38.356850+00:00",
+  "database": "arxiv",
+  "query": "ti:\"FINDCHIRP\"",
+  "limit": 5,
+  "error": null,
+  "results": [
+    {
+      "title": "FINDCHIRP: an algorithm for detection of gravitational waves from inspiraling compact binaries",
+      "authors": [
+        "Bruce Allen",
+        "Warren G. Anderson",
+        "Patrick R. Brady",
+        "Duncan A. Brown",
+        "Jolien D. E. Creighton"
+      ],
+      "year": 2005,
+      "doi": "10.1103/PhysRevD.85.122006",
+      "url": "http://arxiv.org/abs/gr-qc/0509116v3",
+      "id": "arxiv-http://arxiv.org/abs/gr-qc/0509116v3",
+      "rank": 1
+    },
+    {
+      "title": "Beyond FINDCHIRP: Breaking the memory wall and optimal FFTs for Gravitational-Wave Matched-Filter Searches with Ratio-Filter Dechirping",
+      "authors": [
+        "Alexander H. Nitz",
+        "Keisi Kacanja",
+        "Kanchan Soni"
+      ],
+      "year": 2026,
+      "doi": "10.1103/k21q-wp8f",
+      "url": "https://arxiv.org/abs/2601.18835",
+      "id": "arxiv-2601.18835",
+      "rank": 2
+    }
+  ]
+}
