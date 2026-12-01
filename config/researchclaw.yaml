@@ -1,0 +1,49 @@
+project:
+  name: robust-psd-bench
+  mode: semi-auto
+research:
+  topic: Robust background spectrum estimation under intermittent interference
+  domains: [signal-processing]
+runtime:
+  timezone: Asia/Shanghai
+  max_parallel_tasks: 1
+  retry_limit: 0
+notifications:
+  channel: console
+knowledge_base:
+  backend: markdown
+  root: docs
+llm:
+  provider: acp
+  primary_model: codex
+  api_key_env: ''
+  fallback_models: []
+  acp:
+    agent: codex
+    cwd: .
+security:
+  hitl_required_stages: [5, 9, 20]
+  allow_publish_without_approval: false
+  redact_sensitive_logs: true
+experiment:
+  mode: sandbox
+  time_budget_sec: 180
+  max_iterations: 1
+  metric_key: band_mae_db
+  metric_direction: minimize
+  sandbox:
+    python_path: .venv/Scripts/python.exe
+    gpu_required: false
+  opencode:
+    enabled: false
+    auto: false
+literature_search:
+  sources: [openalex, arxiv]
+  max_results_per_query: 5
+openclaw_bridge:
+  use_cron: false
+  use_message: false
+  use_memory: false
+  use_sessions_spawn: false
+  use_web_fetch: false
+  use_browser: false
