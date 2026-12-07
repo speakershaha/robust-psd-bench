@@ -1,0 +1,23 @@
+{
+  "config": {
+    "manifest": "real_data_manifest.yaml",
+    "record_length": 8192,
+    "lengths": [
+      0,
+      1,
+      4,
+      16,
+      64,
+      256
+    ],
+    "seed": 407000,
+    "bootstrap_draws": 4000
+  },
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "pairs": 114,
+  "sites": 6,
+  "bootstrap_unit": "station",
+  "aggregation": "equal pairs within site, equal sites and lengths"
+}

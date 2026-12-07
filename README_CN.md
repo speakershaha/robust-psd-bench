@@ -6,6 +6,10 @@
 
 ![各突发长度下的谱误差、受扰窗口估计比例与真实比例](results/bench-v0.1/baselines_comparison.png)
 
+## 真实水听器验证（v0.4.0）
+
+M4 将固定参数的六种估计器用于 NOAA 与美国海军 SanctSound 项目六个站点的水听器录音。在同段和相邻段两种参考谱下，UTOSF 的总体误差均低于中位数 Welch。置信区间按站点重采样。[实验方法与局限](docs/REPORT.md#m4--real-public-sensor-semi-synthetic-validation)
+
 ## 复现 v0.1.0
 
 在仓库根目录使用 Python 3.11 或更高版本的虚拟环境，输出目录须为新目录。

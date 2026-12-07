@@ -6,6 +6,17 @@ How much does burst length change a background power spectral density (PSD) esti
 
 ![Band error and estimated versus true window occupancy across burst lengths](results/bench-v0.1/baselines_comparison.png)
 
+## Real hydrophone validation (v0.4.0)
+
+M4 applies the six locked estimators to six NOAA/Navy SanctSound sites. UTOSF had lower overall error than median Welch against both observed reference spectra. [Methods, results and limitations](docs/REPORT.md#m4--real-public-sensor-semi-synthetic-validation)
+
+With the package installed in the active virtual environment, run:
+
+```sh
+python scripts/fetch_real_data.py --manifest configs/real_data_manifest.yaml --out data/raw
+rpsd real configs/m4_real_semi_synth.yaml --data-dir data/raw --output outputs/real --plot outputs/real/real_sensor_comparison.png
+```
+
 ## Reproduce v0.1.0
 
 From the repository root in a Python 3.11+ virtual environment, choose a fresh output directory.

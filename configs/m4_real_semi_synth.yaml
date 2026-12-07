@@ -1,0 +1,5 @@
+manifest: real_data_manifest.yaml
+record_length: 8192
+lengths: [0, 1, 4, 16, 64, 256]
+seed: 407000
+bootstrap_draws: 4000

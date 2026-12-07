@@ -1,0 +1,4170 @@
+{
+  "manifest": {
+    "license_evidence": "https://www.fisheries.noaa.gov/inport/item/80343",
+    "recordings": [
+      {
+        "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+        "station_or_site": "CI01",
+        "session_group": "CI01_20181106",
+        "url": "https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/ci01/sanctsound_ci01_01_sound_clips/data/SanctSound_CI01_01_soundscape_20181106T132459Z.wav?generation=1685133007169987",
+        "license": "CC0-1.0",
+        "attribution": "NOAA Office of National Marine Sanctuaries and U.S. Navy, SanctSound; archived by NOAA NCEI.",
+        "fs_hz": 96000,
+        "format": "wav",
+        "bytes": 960220,
+        "sha256": "00c7ced7f3717862fad7e85b7d68575a83d8854b565e3a76cd01322a062b7b57"
+      },
+      {
+        "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+        "station_or_site": "CI02",
+        "session_group": "CI02_20181103",
+        "url": "https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/ci02/sanctsound_ci02_01_sound_clips/data/SanctSound_CI02_01_soundscape_20181103T005547Z.wav?generation=1685132936563884",
+        "license": "CC0-1.0",
+        "attribution": "NOAA Office of National Marine Sanctuaries and U.S. Navy, SanctSound; archived by NOAA NCEI.",
+        "fs_hz": 96000,
+        "format": "wav",
+        "bytes": 960236,
+        "sha256": "40d6b3a3c3a2093481adef1875f18147bc8e0c13801e1c422ee6706750b69177"
+      },
+      {
+        "id": "SanctSound_FK01_04_soundscape_20200411T021250Z",
+        "station_or_site": "FK01",
+        "session_group": "FK01_20200411",
+        "url": "https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/fk01/sanctsound_fk01_04_sound_clips/data/SanctSound_FK01_04_soundscape_20200411T021250Z.wav?generation=1685132670619879",
+        "license": "CC0-1.0",
+        "attribution": "NOAA Office of National Marine Sanctuaries and U.S. Navy, SanctSound; archived by NOAA NCEI.",
+        "fs_hz": 48000,
+        "format": "wav",
+        "bytes": 480228,
+        "sha256": "bca85f8b209bc99653300693588a8f24659a47ccf507a3b800412ef55d6501f4"
+      },
+      {
+        "id": "SanctSound_FK02_05_soundscape_20200812T030006Z",
+        "station_or_site": "FK02",
+        "session_group": "FK02_20200812",
+        "url": "https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/fk02/sanctsound_fk02_05_sound_clips/data/SanctSound_FK02_05_soundscape_20200812T030006Z.wav?generation=1685132614962168",
+        "license": "CC0-1.0",
+        "attribution": "NOAA Office of National Marine Sanctuaries and U.S. Navy, SanctSound; archived by NOAA NCEI.",
+        "fs_hz": 48000,
+        "format": "wav",
+        "bytes": 480228,
+        "sha256": "9ca296a206922b00b070d5b16793e356a99c83684808f4a7fe899601455a4052"
+      },
+      {
+        "id": "SanctSound_GR01_01_soundscape_20190131T101255Z",
+        "station_or_site": "GR01",
+        "session_group": "GR01_20190131",
+        "url": "https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/gr01/sanctsound_gr01_01_sound_clips/data/SanctSound_GR01_01_soundscape_20190131T101255Z.wav?generation=1685132569800349",
+        "license": "CC0-1.0",
+        "attribution": "NOAA Office of National Marine Sanctuaries and U.S. Navy, SanctSound; archived by NOAA NCEI.",
+        "fs_hz": 48000,
+        "format": "wav",
+        "bytes": 480228,
+        "sha256": "8c15c0f3474667464473234d20aeeff80b26773b48304a5c429f9ea852a39ef6"
+      },
+      {
+        "id": "SanctSound_GR02_02_soundscape_20190904T043140Z",
+        "station_or_site": "GR02",
+        "session_group": "GR02_20190904",
+        "url": "https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/gr02/sanctsound_gr02_02_sound_clips/data/SanctSound_GR02_02_soundscape_20190904T043140Z.wav?generation=1685132537522426",
+        "license": "CC0-1.0",
+        "attribution": "NOAA Office of National Marine Sanctuaries and U.S. Navy, SanctSound; archived by NOAA NCEI.",
+        "fs_hz": 48000,
+        "format": "wav",
+        "bytes": 480228,
+        "sha256": "ddf2b79193a2fe5b71485e04ea1e8dc854e093ec4f5e2ea09e5974a5015bdc11"
+      }
+    ]
+  },
+  "pairs": [
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 0,
+      "natural_drift_db": 2.569314882232485,
+      "background_band_rms": 234.47712094776034,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.695257536977566
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.62187866446207
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.8244341849257593
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7207349734249355
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6778728304447212
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 16384,
+      "natural_drift_db": 2.4725649123156384,
+      "background_band_rms": 326.7852161743321,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.698319221974167
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5335336593077296
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.788800126189451
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.809644858191314
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.825147740529861
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 32768,
+      "natural_drift_db": 6.263488953311756,
+      "background_band_rms": 217.4561118551152,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.692165841739801
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.4872968047402484
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.570644448802427
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.4996929080186483
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.589550666129588
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 49152,
+      "natural_drift_db": 4.510008331347999,
+      "background_band_rms": 191.97252896895642,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.703131550918855
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5721769987840304
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6423592571820778
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5340113555105583
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.558154612178648
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 65536,
+      "natural_drift_db": 5.298516694987252,
+      "background_band_rms": 279.4784541501514,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.700062159202284
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.516291165379186
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.38793803520246
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.3547123074740863
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.282796935743562
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 81920,
+      "natural_drift_db": 1.4996664406890179,
+      "background_band_rms": 200.05547770803454,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.631066350160755
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.8056565253720827
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.9885590295459923
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 4.01496292549032
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.947210225582097
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 98304,
+      "natural_drift_db": 3.895887416489725,
+      "background_band_rms": 720.595566099607,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6320638387741915
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.631846595621406
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.686769274616342
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.681585188555391
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.773239992906566
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 114688,
+      "natural_drift_db": 0.9645476467249932,
+      "background_band_rms": 142.47462624043126,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.601542110627987
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6856848791770664
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.65219460290772
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.762495577676682
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.738069106918585
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 131072,
+      "natural_drift_db": 4.396542286951275,
+      "background_band_rms": 471.84558515313535,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6874084459768337
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.752138296062994
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.635231396996468
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5627402302387603
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.474778177054443
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 147456,
+      "natural_drift_db": 2.1619190923882856,
+      "background_band_rms": 218.75458830081064,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.000000000000004,
+          "whole_record_inband_inr_db": 3.647171770402216
+        },
+        "4": {
+          "active_rms_inr_db": 20.000000000000004,
+          "whole_record_inband_inr_db": 3.76379356093913
+        },
+        "16": {
+          "active_rms_inr_db": 20.000000000000004,
+          "whole_record_inband_inr_db": 3.798264664896304
+        },
+        "64": {
+          "active_rms_inr_db": 20.000000000000004,
+          "whole_record_inband_inr_db": 3.8195478673908436
+        },
+        "256": {
+          "active_rms_inr_db": 20.000000000000004,
+          "whole_record_inband_inr_db": 3.9077666733435783
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 163840,
+      "natural_drift_db": 5.725325130944809,
+      "background_band_rms": 302.09087366434545,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.8691723796963053
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.71243697280684
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.802700059778452
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6444009505911064
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.634275973408113
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 180224,
+      "natural_drift_db": 3.6705607343464774,
+      "background_band_rms": 148.7536125130221,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.733008774174931
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.681162582853309
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.673948048023701
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.516220000560928
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.451876021715136
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 196608,
+      "natural_drift_db": 2.887947191031368,
+      "background_band_rms": 179.38106763653042,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7267875558091785
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7129838834298203
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.8831339627814443
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 4.053935499392432
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 4.025489804458554
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 212992,
+      "natural_drift_db": 2.635160616024801,
+      "background_band_rms": 220.8547620850929,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6869868654242186
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7105493942420043
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.4602302191533925
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.304802660521186
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.3070069632842696
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 229376,
+      "natural_drift_db": 2.731370679795958,
+      "background_band_rms": 165.58903759281293,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6871589984952955
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5815230455977716
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.512188506831863
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.682854318371857
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.752949187151921
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 245760,
+      "natural_drift_db": 4.545095135860777,
+      "background_band_rms": 259.0193942277813,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6935001328431625
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.468525135782152
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.3759303067869304
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.4081839113566694
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.391113869398483
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 262144,
+      "natural_drift_db": 10.747149572742567,
+      "background_band_rms": 535.4724751444404,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.736174403525345
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.722599728875567
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.556309412889598
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.4846039257379853
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5504284801176142
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 278528,
+      "natural_drift_db": 3.4198323541330415,
+      "background_band_rms": 262.19612354014856,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7392871372098693
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.613186774716206
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6027348729838633
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7347520482589376
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.705421357691523
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 294912,
+      "natural_drift_db": 3.7649007236353067,
+      "background_band_rms": 140.8018411075979,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.677289038754436
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7408527289564537
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5670985342478083
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.3117741620758196
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.2667676743553025
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 311296,
+      "natural_drift_db": 2.0435398586564113,
+      "background_band_rms": 238.6690685035209,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.732406573664677
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.694815748567986
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.906320967312455
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 4.028560148339549
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 4.043452107167609
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 327680,
+      "natural_drift_db": 1.5363552934991145,
+      "background_band_rms": 157.56607046285816,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6755106600725362
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.9047713873170675
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.9316613174840453
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.833951173322273
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.8229977628873897
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 344064,
+      "natural_drift_db": 8.759700470112133,
+      "background_band_rms": 256.5002541544638,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7341150606890587
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5716723830140036
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.909818807524024
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.966025344361894
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.951779160292074
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 360448,
+      "natural_drift_db": 6.019864891143647,
+      "background_band_rms": 366.0871354683024,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6773346302242005
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6420029686656337
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5047145521537364
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6543829067603943
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6287509795071986
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 376832,
+      "natural_drift_db": 1.500027866882788,
+      "background_band_rms": 215.4447727509627,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.608862120564458
+        },
+        "4": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.7423715591860534
+        },
+        "16": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.8512753124355785
+        },
+        "64": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.8534353192098285
+        },
+        "256": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.861930378227458
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 393216,
+      "natural_drift_db": 2.656876272118261,
+      "background_band_rms": 198.23252787820562,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.801134014539924
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6106674620120165
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.485731643501435
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5245392905461896
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.557871797592223
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 409600,
+      "natural_drift_db": 8.357370666555207,
+      "background_band_rms": 383.4473657765139,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.68325798589326
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7856219014787134
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.701999197079168
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.642859642524463
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.652712880396969
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 425984,
+      "natural_drift_db": 3.836513904507004,
+      "background_band_rms": 161.9327750882243,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6849493684780033
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.622506989362547
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.843785102005421
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.801651210650507
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.739406750327512
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 442368,
+      "natural_drift_db": 2.8138875290928373,
+      "background_band_rms": 191.36365980628727,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.6763945550364903
+        },
+        "4": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.6243247611107203
+        },
+        "16": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.7872357920083233
+        },
+        "64": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.773424919600763
+        },
+        "256": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.7524502552039425
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI01_01_soundscape_20181106T132459Z",
+      "station": "CI01",
+      "session_group": "CI01_20181106",
+      "start_sample": 458752,
+      "natural_drift_db": 2.3228756759861815,
+      "background_band_rms": 219.8449127440682,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.732130181246374
+        },
+        "4": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.728959471517243
+        },
+        "16": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.8659338545328277
+        },
+        "64": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.919611187321108
+        },
+        "256": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.984905843765627
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 0,
+      "natural_drift_db": 1.3031467595482502,
+      "background_band_rms": 255.60560588984688,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.69401142357857
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6038348009883867
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6889657664996096
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.662134026147089
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.580195642149046
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 16384,
+      "natural_drift_db": 2.717179248048519,
+      "background_band_rms": 299.37502435016813,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.658111644045572
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7952863253575337
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.8481353400061185
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.823030327937208
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7830264216978504
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 32768,
+      "natural_drift_db": 1.1327928007178827,
+      "background_band_rms": 290.59860486959104,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.699603915149341
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6382923846539676
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.4111478019730517
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.54317009590246
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5457404943593773
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 49152,
+      "natural_drift_db": 2.0377351686433913,
+      "background_band_rms": 286.34242020894806,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.750115881657311
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.4842215763862865
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5493271622237894
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.444752801573973
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.424190770018771
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 65536,
+      "natural_drift_db": 0.8699495260763367,
+      "background_band_rms": 257.07871594493326,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6147086901046146
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7359234192978965
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.465914886830194
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.368427394007545
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.348282938313049
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 81920,
+      "natural_drift_db": 2.5636478496629644,
+      "background_band_rms": 332.03495641041474,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.68396227997771
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.591754712223427
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.621711672724821
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6271227267131056
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6053503926089894
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 98304,
+      "natural_drift_db": 0.6835974417187636,
+      "background_band_rms": 272.08966416126486,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.687059104618338
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.707253377055909
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.57067100509012
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.63694095725909
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6959969050673216
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 114688,
+      "natural_drift_db": 1.235680291192827,
+      "background_band_rms": 246.2017868265947,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.63967855490829
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.834196347296554
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.902178806062166
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.9595595947619593
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 4.038093920608508
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 131072,
+      "natural_drift_db": 0.7878624647276423,
+      "background_band_rms": 256.06644690796793,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6740728488106704
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.72735304250034
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7455939114331427
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6715387196664513
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.734903201846029
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 147456,
+      "natural_drift_db": 0.7110413855908551,
+      "background_band_rms": 245.9328652267996,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.7291593977625705
+        },
+        "4": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.8463514363347837
+        },
+        "16": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.8705758015851544
+        },
+        "64": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.8556292168917485
+        },
+        "256": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.887123480062163
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 163840,
+      "natural_drift_db": 3.11473070084228,
+      "background_band_rms": 252.96422865887644,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6589442366221894
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.767413421741901
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 4.006948750434145
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 4.100305619176542
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 4.088189693365328
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 180224,
+      "natural_drift_db": 3.112920773539382,
+      "background_band_rms": 346.70113903829196,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.7298348206947454
+        },
+        "4": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.7837859438637533
+        },
+        "16": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.7197035684896367
+        },
+        "64": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.6694103463156074
+        },
+        "256": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.5637125388343884
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 196608,
+      "natural_drift_db": 0.9573573228289186,
+      "background_band_rms": 253.13436946835756,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.706669419813771
+        },
+        "4": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.7735787521182527
+        },
+        "16": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.616917264392349
+        },
+        "64": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.6739970952957113
+        },
+        "256": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.7468573479778127
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 212992,
+      "natural_drift_db": 1.768105292235359,
+      "background_band_rms": 273.0154015062986,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6511489995124875
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7079766346893
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.8396028264740822
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.857961347285992
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.8412343455513365
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 229376,
+      "natural_drift_db": 0.942011900140147,
+      "background_band_rms": 267.2609329792902,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6575471727119795
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.761052493655315
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5489012873170296
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5005960308726025
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.481403833708085
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 245760,
+      "natural_drift_db": 1.068170672875991,
+      "background_band_rms": 276.895275465455,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7195094395565595
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.8656442628206116
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 4.04577463253465
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 4.037249772851793
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.990966920048842
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 262144,
+      "natural_drift_db": 0.7183203347713739,
+      "background_band_rms": 244.36110848592736,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7285301238514528
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6769312349255183
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7486120858529564
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7189236303080726
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.672737906127863
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 278528,
+      "natural_drift_db": 0.7749636183389502,
+      "background_band_rms": 265.78723241611766,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7164746519901657
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.74632702125754
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5639036339441654
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6473752816558824
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6408091212147093
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 294912,
+      "natural_drift_db": 0.8657358068341061,
+      "background_band_rms": 276.0202178269399,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7613771049386346
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.676546645840215
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6835490670316307
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.695616826495842
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.733981108728273
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 311296,
+      "natural_drift_db": 3.73213044385153,
+      "background_band_rms": 374.4794201780437,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.6087259862618835
+        },
+        "4": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.6855325661514775
+        },
+        "16": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.687022603618967
+        },
+        "64": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.6389823173446474
+        },
+        "256": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.669425819249663
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 327680,
+      "natural_drift_db": 1.7413317114252669,
+      "background_band_rms": 237.34752951729885,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7156007860377853
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.674288650906629
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6704834402338986
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5994650764613327
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.763227582552255
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 344064,
+      "natural_drift_db": 3.9869905098108367,
+      "background_band_rms": 239.4950528748155,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7848865966397716
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7234381919920927
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5939347738567315
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6434226590625665
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.711986837586954
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 360448,
+      "natural_drift_db": 0.7876486743740648,
+      "background_band_rms": 247.42548349416566,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7118071073053818
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5949525516175247
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5635727563098096
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.470894361806312
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5115018745388222
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 376832,
+      "natural_drift_db": 1.0100339970254333,
+      "background_band_rms": 252.56072663159495,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.6484464052348913
+        },
+        "4": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.856950658020111
+        },
+        "16": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.731238188697782
+        },
+        "64": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.7680791950877635
+        },
+        "256": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.778631141237078
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 393216,
+      "natural_drift_db": 0.7439982691067922,
+      "background_band_rms": 238.32799748466124,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.778329761022228
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6841012854287425
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7087743331019136
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.637505378498853
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.621618882591923
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 409600,
+      "natural_drift_db": 1.7064194450114314,
+      "background_band_rms": 316.9676195415443,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.74865481649731
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.552526533215526
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5201252066069877
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5769625107866743
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.522603310248652
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 425984,
+      "natural_drift_db": 3.0857125723732457,
+      "background_band_rms": 257.33555774589695,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6986624298114505
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.885364677235831
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.8615794032333026
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.9641249697700998
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.9691598256965106
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 442368,
+      "natural_drift_db": 2.1271804466637043,
+      "background_band_rms": 303.4532123167931,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.735459911299129
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.753814651923027
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.522688602114321
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.710070358014602
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.73926614951347
+        }
+      }
+    },
+    {
+      "id": "SanctSound_CI02_01_soundscape_20181103T005547Z",
+      "station": "CI02",
+      "session_group": "CI02_20181103",
+      "start_sample": 458752,
+      "natural_drift_db": 1.6352762376902508,
+      "background_band_rms": 258.78391682741227,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.748850857275254
+        },
+        "4": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.6828931552957647
+        },
+        "16": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.70946538808681
+        },
+        "64": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.5137440051970383
+        },
+        "256": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.538622164878392
+        }
+      }
+    },
+    {
+      "id": "SanctSound_FK01_04_soundscape_20200411T021250Z",
+      "station": "FK01",
+      "session_group": "FK01_20200411",
+      "start_sample": 0,
+      "natural_drift_db": 5.2916126219431625,
+      "background_band_rms": 70.50174786422217,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6227472540876615
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.612906487525247
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.755435744668097
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7435990641003363
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7034384380594103
+        }
+      }
+    },
+    {
+      "id": "SanctSound_FK01_04_soundscape_20200411T021250Z",
+      "station": "FK01",
+      "session_group": "FK01_20200411",
+      "start_sample": 16384,
+      "natural_drift_db": 2.7798208053052735,
+      "background_band_rms": 119.17739883689865,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.711795846924365
+        },
+        "4": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.4849888906539856
+        },
+        "16": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.6745651442922487
+        },
+        "64": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.680267720237281
+        },
+        "256": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.698213493897163
+        }
+      }
+    },
+    {
+      "id": "SanctSound_FK01_04_soundscape_20200411T021250Z",
+      "station": "FK01",
+      "session_group": "FK01_20200411",
+      "start_sample": 32768,
+      "natural_drift_db": 1.456925697624511,
+      "background_band_rms": 100.54554129531138,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.716428734046265
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.638977647074803
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7950546010275894
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.8091743832992835
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.8284372016720134
+        }
+      }
+    },
+    {
+      "id": "SanctSound_FK01_04_soundscape_20200411T021250Z",
+      "station": "FK01",
+      "session_group": "FK01_20200411",
+      "start_sample": 49152,
+      "natural_drift_db": 2.3609892182594634,
+      "background_band_rms": 96.09632473041114,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.6725232412874966
+        },
+        "4": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.6807443285596757
+        },
+        "16": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.58637872367627
+        },
+        "64": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.395644831664127
+        },
+        "256": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.349852836112826
+        }
+      }
+    },
+    {
+      "id": "SanctSound_FK01_04_soundscape_20200411T021250Z",
+      "station": "FK01",
+      "session_group": "FK01_20200411",
+      "start_sample": 65536,
+      "natural_drift_db": 2.018287520974131,
+      "background_band_rms": 132.1985187764419,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7144240889347
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7735913232277767
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.962228276172754
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.832904983108623
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.8500251910739873
+        }
+      }
+    },
+    {
+      "id": "SanctSound_FK01_04_soundscape_20200411T021250Z",
+      "station": "FK01",
+      "session_group": "FK01_20200411",
+      "start_sample": 81920,
+      "natural_drift_db": 5.114881916821849,
+      "background_band_rms": 95.8067246291709,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.6662589037145352
+        },
+        "4": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.5775444616910805
+        },
+        "16": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.5623056566574323
+        },
+        "64": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.675664716865472
+        },
+        "256": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.7080607308390583
+        }
+      }
+    },
+    {
+      "id": "SanctSound_FK01_04_soundscape_20200411T021250Z",
+      "station": "FK01",
+      "session_group": "FK01_20200411",
+      "start_sample": 98304,
+      "natural_drift_db": 1.4407758581691625,
+      "background_band_rms": 131.57237831786912,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6868423589816572
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.703706814752095
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7266981205713545
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7667485142025594
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.752494746402675
+        }
+      }
+    },
+    {
+      "id": "SanctSound_FK01_04_soundscape_20200411T021250Z",
+      "station": "FK01",
+      "session_group": "FK01_20200411",
+      "start_sample": 114688,
+      "natural_drift_db": 3.5186100716414073,
+      "background_band_rms": 127.93210389882552,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6722795775783155
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.583331523517967
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.9048414283365234
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.9746897316934895
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.9254912084893423
+        }
+      }
+    },
+    {
+      "id": "SanctSound_FK01_04_soundscape_20200411T021250Z",
+      "station": "FK01",
+      "session_group": "FK01_20200411",
+      "start_sample": 131072,
+      "natural_drift_db": 2.261704288213762,
+      "background_band_rms": 99.67790273094393,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.7131910511051247
+        },
+        "4": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.7376824763835548
+        },
+        "16": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.3327681875047253
+        },
+        "64": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.327514452322651
+        },
+        "256": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.317310565215876
+        }
+      }
+    },
+    {
+      "id": "SanctSound_FK01_04_soundscape_20200411T021250Z",
+      "station": "FK01",
+      "session_group": "FK01_20200411",
+      "start_sample": 147456,
+      "natural_drift_db": 2.86727319190755,
+      "background_band_rms": 75.92919796035247,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7226696790216462
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5825994009041437
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.3862788127124634
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.424631506490222
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.4181816191467322
+        }
+      }
+    },
+    {
+      "id": "SanctSound_FK01_04_soundscape_20200411T021250Z",
+      "station": "FK01",
+      "session_group": "FK01_20200411",
+      "start_sample": 163840,
+      "natural_drift_db": 2.222978316283052,
+      "background_band_rms": 124.50141342618848,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.683823885049688
+        },
+        "4": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.797157321251057
+        },
+        "16": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.860661522899855
+        },
+        "64": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.914458390129516
+        },
+        "256": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.8993581865236333
+        }
+      }
+    },
+    {
+      "id": "SanctSound_FK01_04_soundscape_20200411T021250Z",
+      "station": "FK01",
+      "session_group": "FK01_20200411",
+      "start_sample": 180224,
+      "natural_drift_db": 2.515083693253463,
+      "background_band_rms": 144.15152726799846,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6615711528395893
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.810647991935289
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.743840087102726
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.807688985391841
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.75033764713046
+        }
+      }
+    },
+    {
+      "id": "SanctSound_FK01_04_soundscape_20200411T021250Z",
+      "station": "FK01",
+      "session_group": "FK01_20200411",
+      "start_sample": 196608,
+      "natural_drift_db": 2.668534129345126,
+      "background_band_rms": 144.3247821357701,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6898512385303404
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7832621831565136
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7288034356985325
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5828508697312063
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.576490819925422
+        }
+      }
+    },
+    {
+      "id": "SanctSound_FK01_04_soundscape_20200411T021250Z",
+      "station": "FK01",
+      "session_group": "FK01_20200411",
+      "start_sample": 212992,
+      "natural_drift_db": 1.7602048341556018,
+      "background_band_rms": 140.45715028005242,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6368692878874804
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.9232382743019754
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.903064246338401
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.9791967626843814
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.986608694229792
+        }
+      }
+    },
+    {
+      "id": "SanctSound_FK02_05_soundscape_20200812T030006Z",
+      "station": "FK02",
+      "session_group": "FK02_20200812",
+      "start_sample": 0,
+      "natural_drift_db": 3.626916899248022,
+      "background_band_rms": 29.730500470612977,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6465363422429418
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.905562558748782
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 4.10305989749365
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 4.087287308421189
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.9690985626028037
+        }
+      }
+    },
+    {
+      "id": "SanctSound_FK02_05_soundscape_20200812T030006Z",
+      "station": "FK02",
+      "session_group": "FK02_20200812",
+      "start_sample": 16384,
+      "natural_drift_db": 4.15892331889912,
+      "background_band_rms": 35.1660011083824,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6362701154478905
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.763412656589294
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.692029030489242
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.736754945258174
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6907895833914113
+        }
+      }
+    },
+    {
+      "id": "SanctSound_FK02_05_soundscape_20200812T030006Z",
+      "station": "FK02",
+      "session_group": "FK02_20200812",
+      "start_sample": 32768,
+      "natural_drift_db": 1.4063925145072527,
+      "background_band_rms": 32.453134679871226,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.6810873560837676
+        },
+        "4": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.7349370702414477
+        },
+        "16": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.8581369090737985
+        },
+        "64": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.895778624707318
+        },
+        "256": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.924719007457111
+        }
+      }
+    },
+    {
+      "id": "SanctSound_FK02_05_soundscape_20200812T030006Z",
+      "station": "FK02",
+      "session_group": "FK02_20200812",
+      "start_sample": 49152,
+      "natural_drift_db": 2.987617887007667,
+      "background_band_rms": 50.01221904069324,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6973532970767264
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.715170210631383
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.700671251712195
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5868065282723616
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.4913303420657766
+        }
+      }
+    },
+    {
+      "id": "SanctSound_FK02_05_soundscape_20200812T030006Z",
+      "station": "FK02",
+      "session_group": "FK02_20200812",
+      "start_sample": 65536,
+      "natural_drift_db": 1.1228431886112131,
+      "background_band_rms": 38.73509639277166,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7092340639158428
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.663143088323151
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7565568208878712
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.748295178707013
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.8347095146925216
+        }
+      }
+    },
+    {
+      "id": "SanctSound_FK02_05_soundscape_20200812T030006Z",
+      "station": "FK02",
+      "session_group": "FK02_20200812",
+      "start_sample": 81920,
+      "natural_drift_db": 3.5410708382046026,
+      "background_band_rms": 43.85575312843505,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6719689785546454
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6374938945177164
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.948520212805195
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.941921660141622
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.9590837039868054
+        }
+      }
+    },
+    {
+      "id": "SanctSound_FK02_05_soundscape_20200812T030006Z",
+      "station": "FK02",
+      "session_group": "FK02_20200812",
+      "start_sample": 98304,
+      "natural_drift_db": 2.2744167282572327,
+      "background_band_rms": 35.108921700748866,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7104967301797247
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.82443889395876
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.8022829747288474
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 4.006947270476117
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 4.073738247789062
+        }
+      }
+    },
+    {
+      "id": "SanctSound_FK02_05_soundscape_20200812T030006Z",
+      "station": "FK02",
+      "session_group": "FK02_20200812",
+      "start_sample": 114688,
+      "natural_drift_db": 4.022694478353082,
+      "background_band_rms": 84.73104116239907,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.715273392384402
+        },
+        "4": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.590553052311876
+        },
+        "16": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.532675176689551
+        },
+        "64": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.6060089877262698
+        },
+        "256": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.6481726066493954
+        }
+      }
+    },
+    {
+      "id": "SanctSound_FK02_05_soundscape_20200812T030006Z",
+      "station": "FK02",
+      "session_group": "FK02_20200812",
+      "start_sample": 131072,
+      "natural_drift_db": 1.7946916700566462,
+      "background_band_rms": 39.40514696178767,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7824926609469807
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.8273903631104096
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6043307452302473
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.594707912703128
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5831365161708364
+        }
+      }
+    },
+    {
+      "id": "SanctSound_FK02_05_soundscape_20200812T030006Z",
+      "station": "FK02",
+      "session_group": "FK02_20200812",
+      "start_sample": 147456,
+      "natural_drift_db": 2.3508457488565258,
+      "background_band_rms": 43.70415921495287,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.693643096988098
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.8387589410894165
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.8906134127763843
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.941287686802875
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.901532549139348
+        }
+      }
+    },
+    {
+      "id": "SanctSound_FK02_05_soundscape_20200812T030006Z",
+      "station": "FK02",
+      "session_group": "FK02_20200812",
+      "start_sample": 163840,
+      "natural_drift_db": 2.039441970652444,
+      "background_band_rms": 45.530886540002214,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7122761567617113
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.658765180497709
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.3166874131486956
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.3343576508496815
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.2724460793080516
+        }
+      }
+    },
+    {
+      "id": "SanctSound_FK02_05_soundscape_20200812T030006Z",
+      "station": "FK02",
+      "session_group": "FK02_20200812",
+      "start_sample": 180224,
+      "natural_drift_db": 2.3910580558342613,
+      "background_band_rms": 47.17847104708576,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.719034582222504
+        },
+        "4": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.7863755063035103
+        },
+        "16": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.9231606121932314
+        },
+        "64": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.908385672427261
+        },
+        "256": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.806033711258065
+        }
+      }
+    },
+    {
+      "id": "SanctSound_FK02_05_soundscape_20200812T030006Z",
+      "station": "FK02",
+      "session_group": "FK02_20200812",
+      "start_sample": 196608,
+      "natural_drift_db": 10.322199784987065,
+      "background_band_rms": 208.73610780709885,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.6967614932287547
+        },
+        "4": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.449305859090889
+        },
+        "16": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.554413576417824
+        },
+        "64": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.4650920445572275
+        },
+        "256": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.5201079804064426
+        }
+      }
+    },
+    {
+      "id": "SanctSound_FK02_05_soundscape_20200812T030006Z",
+      "station": "FK02",
+      "session_group": "FK02_20200812",
+      "start_sample": 212992,
+      "natural_drift_db": 5.9102149256505,
+      "background_band_rms": 44.18525534296873,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.77611243939302
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.818967985585859
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.9069573816127887
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 4.0004827359119774
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.940351766409581
+        }
+      }
+    },
+    {
+      "id": "SanctSound_GR01_01_soundscape_20190131T101255Z",
+      "station": "GR01",
+      "session_group": "GR01_20190131",
+      "start_sample": 0,
+      "natural_drift_db": 5.101655289613671,
+      "background_band_rms": 57.68489239816747,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6823734500530687
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.596901058406965
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7231060905591615
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6332906437156525
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6421664211543554
+        }
+      }
+    },
+    {
+      "id": "SanctSound_GR01_01_soundscape_20190131T101255Z",
+      "station": "GR01",
+      "session_group": "GR01_20190131",
+      "start_sample": 16384,
+      "natural_drift_db": 3.214048179002613,
+      "background_band_rms": 90.01032707885322,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.695271027371887
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6504685475780185
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.766170503141823
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.741383841409372
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7307323778643435
+        }
+      }
+    },
+    {
+      "id": "SanctSound_GR01_01_soundscape_20190131T101255Z",
+      "station": "GR01",
+      "session_group": "GR01_20190131",
+      "start_sample": 32768,
+      "natural_drift_db": 6.153008718048501,
+      "background_band_rms": 118.16032897011247,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.7010846950199907
+        },
+        "4": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.934228526290378
+        },
+        "16": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 4.067378146949507
+        },
+        "64": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 4.068342242861896
+        },
+        "256": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 4.134906441495599
+        }
+      }
+    },
+    {
+      "id": "SanctSound_GR01_01_soundscape_20190131T101255Z",
+      "station": "GR01",
+      "session_group": "GR01_20190131",
+      "start_sample": 49152,
+      "natural_drift_db": 5.961865734717555,
+      "background_band_rms": 141.6877879321971,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7394172493810123
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.8389503727420666
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.9249160952979167
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.971125481773673
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.9381107086421867
+        }
+      }
+    },
+    {
+      "id": "SanctSound_GR01_01_soundscape_20190131T101255Z",
+      "station": "GR01",
+      "session_group": "GR01_20190131",
+      "start_sample": 65536,
+      "natural_drift_db": 1.5745889838624259,
+      "background_band_rms": 79.24723373154306,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7572305686324796
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6610828391122445
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6955509568576344
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.641227764697912
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5561220384904524
+        }
+      }
+    },
+    {
+      "id": "SanctSound_GR01_01_soundscape_20190131T101255Z",
+      "station": "GR01",
+      "session_group": "GR01_20190131",
+      "start_sample": 81920,
+      "natural_drift_db": 4.1451979471627105,
+      "background_band_rms": 114.0372922638444,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7198343820459345
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5238726791805512
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.4643128046103606
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.488708191778697
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.513046640288259
+        }
+      }
+    },
+    {
+      "id": "SanctSound_GR01_01_soundscape_20190131T101255Z",
+      "station": "GR01",
+      "session_group": "GR01_20190131",
+      "start_sample": 98304,
+      "natural_drift_db": 5.374921704290954,
+      "background_band_rms": 119.0624941057577,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.71608320708847
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.588529456500809
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7803890233530106
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.582698356303016
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5476568486452695
+        }
+      }
+    },
+    {
+      "id": "SanctSound_GR01_01_soundscape_20190131T101255Z",
+      "station": "GR01",
+      "session_group": "GR01_20190131",
+      "start_sample": 114688,
+      "natural_drift_db": 4.773772363735322,
+      "background_band_rms": 190.38759929670465,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6752564296540986
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6628587129678776
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6378434419170365
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.712841341972799
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6979396368117623
+        }
+      }
+    },
+    {
+      "id": "SanctSound_GR01_01_soundscape_20190131T101255Z",
+      "station": "GR01",
+      "session_group": "GR01_20190131",
+      "start_sample": 131072,
+      "natural_drift_db": 1.52046004648104,
+      "background_band_rms": 64.27106215043388,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6953966971657906
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6669956357252813
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5890090698973
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5732956237768656
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.471714554663748
+        }
+      }
+    },
+    {
+      "id": "SanctSound_GR01_01_soundscape_20190131T101255Z",
+      "station": "GR01",
+      "session_group": "GR01_20190131",
+      "start_sample": 147456,
+      "natural_drift_db": 1.4341525119340564,
+      "background_band_rms": 86.24735488172479,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.658257047632629
+        },
+        "4": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.7865255663790025
+        },
+        "16": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.7768277430216717
+        },
+        "64": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.755071871032167
+        },
+        "256": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.7001211307367003
+        }
+      }
+    },
+    {
+      "id": "SanctSound_GR01_01_soundscape_20190131T101255Z",
+      "station": "GR01",
+      "session_group": "GR01_20190131",
+      "start_sample": 163840,
+      "natural_drift_db": 3.379555730949356,
+      "background_band_rms": 68.77524297634064,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6784893638993186
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.747271218246786
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.8207892928761433
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.9066677525978557
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.8842632310023664
+        }
+      }
+    },
+    {
+      "id": "SanctSound_GR01_01_soundscape_20190131T101255Z",
+      "station": "GR01",
+      "session_group": "GR01_20190131",
+      "start_sample": 180224,
+      "natural_drift_db": 2.241115967036981,
+      "background_band_rms": 87.39211585229208,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.7218813512073154
+        },
+        "4": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.3925241662252197
+        },
+        "16": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.5587872704007744
+        },
+        "64": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.621064267810638
+        },
+        "256": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.726353979533565
+        }
+      }
+    },
+    {
+      "id": "SanctSound_GR01_01_soundscape_20190131T101255Z",
+      "station": "GR01",
+      "session_group": "GR01_20190131",
+      "start_sample": 196608,
+      "natural_drift_db": 2.8904433086970918,
+      "background_band_rms": 84.1056165147958,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.684344112618983
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.585395732286921
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.641513183585623
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.757273013685934
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.643839110222938
+        }
+      }
+    },
+    {
+      "id": "SanctSound_GR01_01_soundscape_20190131T101255Z",
+      "station": "GR01",
+      "session_group": "GR01_20190131",
+      "start_sample": 212992,
+      "natural_drift_db": 6.207385591695473,
+      "background_band_rms": 91.70633233901667,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.711390354090634
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5708469894162613
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.568707888804604
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.470507901163545
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5010237094671077
+        }
+      }
+    },
+    {
+      "id": "SanctSound_GR02_02_soundscape_20190904T043140Z",
+      "station": "GR02",
+      "session_group": "GR02_20190904",
+      "start_sample": 0,
+      "natural_drift_db": 5.4348228663508715,
+      "background_band_rms": 20.373123659208815,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.6882989674454913
+        },
+        "4": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.788641662422429
+        },
+        "16": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.7268557116466527
+        },
+        "64": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.684857198310614
+        },
+        "256": {
+          "active_rms_inr_db": 19.999999999999996,
+          "whole_record_inband_inr_db": 3.624856204913163
+        }
+      }
+    },
+    {
+      "id": "SanctSound_GR02_02_soundscape_20190904T043140Z",
+      "station": "GR02",
+      "session_group": "GR02_20190904",
+      "start_sample": 16384,
+      "natural_drift_db": 2.7637372756615277,
+      "background_band_rms": 33.452456256620884,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.729001320917205
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.850935858478322
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.993921212819187
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 4.0430121462595965
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 4.117820311039038
+        }
+      }
+    },
+    {
+      "id": "SanctSound_GR02_02_soundscape_20190904T043140Z",
+      "station": "GR02",
+      "session_group": "GR02_20190904",
+      "start_sample": 32768,
+      "natural_drift_db": 1.5567831931414406,
+      "background_band_rms": 21.13645522457174,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7297337968951245
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.636811711507436
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.631191258980258
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6426032939043216
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.641107337317803
+        }
+      }
+    },
+    {
+      "id": "SanctSound_GR02_02_soundscape_20190904T043140Z",
+      "station": "GR02",
+      "session_group": "GR02_20190904",
+      "start_sample": 49152,
+      "natural_drift_db": 3.6825571521785103,
+      "background_band_rms": 26.247978822382244,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.718769977998806
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5255859422736826
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.4238436842742996
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.4962821388899936
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5569012281274177
+        }
+      }
+    },
+    {
+      "id": "SanctSound_GR02_02_soundscape_20190904T043140Z",
+      "station": "GR02",
+      "session_group": "GR02_20190904",
+      "start_sample": 65536,
+      "natural_drift_db": 6.4216449867277605,
+      "background_band_rms": 48.23738307850357,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.653551458527466
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.598908490946088
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.58207887287753
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6830549952715694
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7081665153468624
+        }
+      }
+    },
+    {
+      "id": "SanctSound_GR02_02_soundscape_20190904T043140Z",
+      "station": "GR02",
+      "session_group": "GR02_20190904",
+      "start_sample": 81920,
+      "natural_drift_db": 10.871518549203595,
+      "background_band_rms": 170.25225797157708,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7023863387737874
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.615400638739703
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7431893636601528
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7565460212107493
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.749361396293303
+        }
+      }
+    },
+    {
+      "id": "SanctSound_GR02_02_soundscape_20190904T043140Z",
+      "station": "GR02",
+      "session_group": "GR02_20190904",
+      "start_sample": 98304,
+      "natural_drift_db": 5.062142509467119,
+      "background_band_rms": 17.098759061556702,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.712965573984895
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.53594050218996
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6313854370960734
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6819897395464096
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.775188634143813
+        }
+      }
+    },
+    {
+      "id": "SanctSound_GR02_02_soundscape_20190904T043140Z",
+      "station": "GR02",
+      "session_group": "GR02_20190904",
+      "start_sample": 114688,
+      "natural_drift_db": 3.990823385253,
+      "background_band_rms": 12.549952203070704,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.675615284673579
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.622072900659579
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.597476164467336
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.509402122469036
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.501457465244271
+        }
+      }
+    },
+    {
+      "id": "SanctSound_GR02_02_soundscape_20190904T043140Z",
+      "station": "GR02",
+      "session_group": "GR02_20190904",
+      "start_sample": 131072,
+      "natural_drift_db": 5.181793218521516,
+      "background_band_rms": 54.79481980774642,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6892234949494647
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7861458106394523
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6809289022792155
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6841120970921013
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6665034199857303
+        }
+      }
+    },
+    {
+      "id": "SanctSound_GR02_02_soundscape_20190904T043140Z",
+      "station": "GR02",
+      "session_group": "GR02_20190904",
+      "start_sample": 147456,
+      "natural_drift_db": 1.6724388362125244,
+      "background_band_rms": 24.869978113457336,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.753858969375436
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7463917549613033
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.910090442736819
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.8604538591808835
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.8938812932755966
+        }
+      }
+    },
+    {
+      "id": "SanctSound_GR02_02_soundscape_20190904T043140Z",
+      "station": "GR02",
+      "session_group": "GR02_20190904",
+      "start_sample": 163840,
+      "natural_drift_db": 4.707229711952317,
+      "background_band_rms": 35.3906124760915,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.6921703677194206
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.8747223920949554
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.835147197381392
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.773260958969862
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.790525663486868
+        }
+      }
+    },
+    {
+      "id": "SanctSound_GR02_02_soundscape_20190904T043140Z",
+      "station": "GR02",
+      "session_group": "GR02_20190904",
+      "start_sample": 180224,
+      "natural_drift_db": 1.6674794176211334,
+      "background_band_rms": 18.25949025433592,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.7386018481551946
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.642687029179231
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.754024769740367
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.851399622755624
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.923076798507746
+        }
+      }
+    },
+    {
+      "id": "SanctSound_GR02_02_soundscape_20190904T043140Z",
+      "station": "GR02",
+      "session_group": "GR02_20190904",
+      "start_sample": 196608,
+      "natural_drift_db": 2.320019792854792,
+      "background_band_rms": 17.05693396781061,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.755278390830746
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.743197591264228
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 4.010488780114816
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 4.111260666201765
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 4.140927080440032
+        }
+      }
+    },
+    {
+      "id": "SanctSound_GR02_02_soundscape_20190904T043140Z",
+      "station": "GR02",
+      "session_group": "GR02_20190904",
+      "start_sample": 212992,
+      "natural_drift_db": 3.856261951123597,
+      "background_band_rms": 22.628926729427217,
+      "injection": {
+        "1": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.700350240894016
+        },
+        "4": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.667103281568659
+        },
+        "16": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5708316754054663
+        },
+        "64": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.5153332168365052
+        },
+        "256": {
+          "active_rms_inr_db": 20.0,
+          "whole_record_inband_inr_db": 3.4502317794495854
+        }
+      }
+    }
+  ],
+  "recording_screens": {
+    "SanctSound_CI01_01_soundscape_20181106T132459Z": {
+      "accepted_pairs": 29,
+      "skipped_flat_pairs": [],
+      "trailing_samples": 4864
+    },
+    "SanctSound_CI02_01_soundscape_20181103T005547Z": {
+      "accepted_pairs": 29,
+      "skipped_flat_pairs": [],
+      "trailing_samples": 4864
+    },
+    "SanctSound_FK01_04_soundscape_20200411T021250Z": {
+      "accepted_pairs": 14,
+      "skipped_flat_pairs": [],
+      "trailing_samples": 10624
+    },
+    "SanctSound_FK02_05_soundscape_20200812T030006Z": {
+      "accepted_pairs": 14,
+      "skipped_flat_pairs": [],
+      "trailing_samples": 10624
+    },
+    "SanctSound_GR01_01_soundscape_20190131T101255Z": {
+      "accepted_pairs": 14,
+      "skipped_flat_pairs": [],
+      "trailing_samples": 10624
+    },
+    "SanctSound_GR02_02_soundscape_20190904T043140Z": {
+      "accepted_pairs": 14,
+      "skipped_flat_pairs": [],
+      "trailing_samples": 10624
+    }
+  },
+  "methods": [
+    "mean",
+    "median",
+    "median_mean",
+    "schwock_oracle",
+    "blind_mad",
+    "utosf"
+  ],
+  "lengths": [
+    0,
+    1,
+    4,
+    16,
+    64,
+    256
+  ],
+  "natural_drift_db": 3.3042953112732056,
+  "stations": {
+    "CI01": {
+      "natural_drift_db": 3.931269352569211,
+      "paired": [
+        [
+          0.0,
+          4.165013846433295,
+          4.146928411226929,
+          4.165013846433289,
+          4.70350612857972,
+          3.6231483935624844
+        ],
+        [
+          8.062856767768313,
+          6.984050027014707,
+          7.03303016483243,
+          3.6732990145855293,
+          6.908928261281813,
+          7.1497470183685845
+        ],
+        [
+          8.076189584152942,
+          5.786848008518195,
+          5.9293949778514365,
+          3.4063786457643883,
+          5.7787440201327716,
+          3.949931968015975
+        ],
+        [
+          7.972520960472212,
+          2.277712757125126,
+          2.2420472540167555,
+          3.8458908116145816,
+          3.0206540074433907,
+          2.2631704071092043
+        ],
+        [
+          7.827414968907172,
+          3.342869159603851,
+          3.3206514129787856,
+          4.0164846632083195,
+          4.258273917425529,
+          2.200537678523478
+        ],
+        [
+          7.641593668467386,
+          3.8022637260309464,
+          3.781051872533008,
+          4.117303896891728,
+          4.554890524434506,
+          2.999094912599645
+        ]
+      ],
+      "adjacent": [
+        [
+          3.931269352569211,
+          4.275008484729202,
+          4.261984806040231,
+          4.275008484729197,
+          4.676925529480283,
+          3.9468611021296645
+        ],
+        [
+          8.69863001649688,
+          7.678948084995285,
+          7.724829063160549,
+          4.827614980890533,
+          7.60734314647823,
+          7.827333591723581
+        ],
+        [
+          8.715985738790941,
+          6.600931603569849,
+          6.716069242862468,
+          4.667768742050212,
+          6.597839786046159,
+          5.030760020972278
+        ],
+        [
+          8.632323366097156,
+          3.1672285986709925,
+          3.193543757677968,
+          4.1683221550083145,
+          3.4795688225481523,
+          3.135258670551676
+        ],
+        [
+          8.522010741821074,
+          3.7627049699420785,
+          3.747185210539569,
+          4.213431729514328,
+          4.314977232710706,
+          3.3579130906542205
+        ],
+        [
+          8.384883438929625,
+          4.011074374687633,
+          4.0019248270509316,
+          4.226286230579695,
+          4.537681352744832,
+          3.622719138336317
+        ]
+      ]
+    },
+    "CI02": {
+      "natural_drift_db": 1.6524714367471205,
+      "paired": [
+        [
+          0.0,
+          0.748406979288395,
+          0.7366151937494309,
+          0.7484069792883924,
+          0.8471437784153643,
+          0.25792274109706503
+        ],
+        [
+          8.085696755442314,
+          7.300039061398346,
+          7.3089981263820585,
+          3.456692326883026,
+          7.203046929533082,
+          7.428635774511315
+        ],
+        [
+          8.069660287527087,
+          6.183707562008865,
+          6.281013471295658,
+          2.9739163664110655,
+          6.135342292346598,
+          5.305968830091461
+        ],
+        [
+          7.9658011498073975,
+          1.8767507546104643,
+          1.9049854552853183,
+          1.0540068970770182,
+          1.4647411167896505,
+          2.354811251077663
+        ],
+        [
+          7.835043447937115,
+          0.7881702765054236,
+          0.7739699681240709,
+          0.7821324057330201,
+          0.7804249232781895,
+          0.8760743652359391
+        ],
+        [
+          7.529215186694225,
+          0.6963219927279987,
+          0.6827740865735841,
+          0.7582855358454741,
+          0.828437873334921,
+          0.5080250291842453
+        ]
+      ],
+      "adjacent": [
+        [
+          1.6524714367471205,
+          1.6953169894266795,
+          1.6831031445721656,
+          1.6953169894266766,
+          1.7832558761706676,
+          1.5360909935350688
+        ],
+        [
+          7.497550470115169,
+          6.744486382304153,
+          6.756280062801899,
+          3.5940880414389795,
+          6.659204091277331,
+          6.861285368155294
+        ],
+        [
+          7.49073954230103,
+          5.677559286129943,
+          5.7739390723847,
+          3.3347124422389145,
+          5.638044054077111,
+          4.842645652504788
+        ],
+        [
+          7.383272074704122,
+          1.985510543377061,
+          1.992049459715071,
+          1.8078115454665558,
+          1.846426719680034,
+          2.2910526477251225
+        ],
+        [
+          7.2944753162677,
+          1.5097101937576658,
+          1.5004241339721798,
+          1.6926033129120541,
+          1.6731732739887593,
+          1.4770873275179717
+        ],
+        [
+          7.010802986682287,
+          1.5879217786691482,
+          1.581249461973791,
+          1.6915892628239575,
+          1.741902926599267,
+          1.496531945712331
+        ]
+      ]
+    },
+    "FK01": {
+      "natural_drift_db": 2.7341201545641085,
+      "paired": [
+        [
+          0.0,
+          3.525581398255305,
+          3.4908417949786865,
+          3.5255813982553,
+          3.864592308601875,
+          2.8476238543887606
+        ],
+        [
+          5.883104910800062,
+          4.836291642315664,
+          4.867880292394631,
+          2.5206423596115877,
+          4.716927875907147,
+          4.985520365951459
+        ],
+        [
+          5.835275419742367,
+          3.9035230292589977,
+          3.932940385025211,
+          2.8849362773292593,
+          3.8486699070548767,
+          3.28321310641943
+        ],
+        [
+          5.798400489607836,
+          1.672552698230738,
+          1.6659584120898039,
+          3.2812044687878816,
+          1.9792728167849716,
+          1.6725044313493345
+        ],
+        [
+          5.608149114189829,
+          2.5579539814404972,
+          2.50881963207695,
+          3.283114262478716,
+          3.29055558658895,
+          1.3486084463560655
+        ],
+        [
+          5.510860959242566,
+          3.1142194907308833,
+          3.0740014289504147,
+          3.4585927342618956,
+          3.6588367499963295,
+          1.9758566632376156
+        ]
+      ],
+      "adjacent": [
+        [
+          2.7341201545641076,
+          4.4656100213030125,
+          4.436385049328317,
+          4.465610021303007,
+          4.7880591649911395,
+          3.868179897155637
+        ],
+        [
+          5.332920351962015,
+          4.508580449453087,
+          4.520373595418062,
+          3.2076542035770914,
+          4.448725030032424,
+          4.64827272154516
+        ],
+        [
+          5.275062943819656,
+          3.8594895852666524,
+          3.880033083123912,
+          3.6503788540963287,
+          3.831623414822251,
+          3.3823159900950377
+        ],
+        [
+          5.253442423353431,
+          2.6396805112856248,
+          2.6416413093352387,
+          4.2820644307252875,
+          3.0150600251006887,
+          2.598974738048091
+        ],
+        [
+          5.171327217807263,
+          3.5812657896696676,
+          3.5203606835893626,
+          4.231916022094972,
+          4.251772919974521,
+          2.7205423865098166
+        ],
+        [
+          5.204754525496877,
+          4.08692005227517,
+          4.052733616214167,
+          4.4049983211046175,
+          4.590622824608822,
+          3.1556861492091817
+        ]
+      ]
+    },
+    "FK02": {
+      "natural_drift_db": 3.4249520006518313,
+      "paired": [
+        [
+          0.0,
+          3.9460091978259517,
+          3.916733526652345,
+          3.9460091978259455,
+          4.821522961182988,
+          3.3670155244168347
+        ],
+        [
+          6.352729421675017,
+          5.354601408768211,
+          5.375318620846163,
+          2.8377587362132206,
+          5.110664472218326,
+          5.518066955621071
+        ],
+        [
+          6.302480248763577,
+          4.213885175861029,
+          4.281353839633366,
+          3.3616931349763592,
+          4.152807166975069,
+          3.7836335793017066
+        ],
+        [
+          6.336302221004684,
+          2.049335601017034,
+          2.0394031599732974,
+          3.4493111698223897,
+          2.5434304480463585,
+          2.166593658356366
+        ],
+        [
+          6.19475061031614,
+          3.044875021680501,
+          2.995693187519285,
+          3.758416365512832,
+          4.393717909052267,
+          1.9001623384407762
+        ],
+        [
+          6.001990985524343,
+          3.5758926831920994,
+          3.5408673406238385,
+          3.8748239695003455,
+          4.648407524053062,
+          2.5574693145894942
+        ]
+      ],
+      "adjacent": [
+        [
+          3.4249520006518313,
+          3.6693317392880367,
+          3.642014844654239,
+          3.6693317392880327,
+          4.4184223427119536,
+          3.309404454307786
+        ],
+        [
+          7.059533371552488,
+          6.1748508620450595,
+          6.187667465907434,
+          3.7286526301396874,
+          5.971091342096029,
+          6.304379913979046
+        ],
+        [
+          7.0075584277163205,
+          5.113811368580984,
+          5.196855973256688,
+          3.9020373756358033,
+          5.087557888038227,
+          4.476982130494387
+        ],
+        [
+          7.014966591017883,
+          2.746415937143449,
+          2.7259586214109293,
+          3.441012422426739,
+          2.9715948306879056,
+          2.6762898705084472
+        ],
+        [
+          6.9524234698655505,
+          3.054718765901716,
+          3.0162825611440107,
+          3.536350382885435,
+          4.0398725127070625,
+          2.674252814474112
+        ],
+        [
+          6.896454338661914,
+          3.394393095986601,
+          3.362097489838295,
+          3.6139497612236986,
+          4.266255171698593,
+          2.8006835239573826
+        ]
+      ]
+    },
+    "GR01": {
+      "natural_drift_db": 3.855155148373411,
+      "paired": [
+        [
+          0.0,
+          5.014735943208521,
+          4.969033065103232,
+          5.014735943208515,
+          5.553319103782458,
+          3.965833955478172
+        ],
+        [
+          6.657262747529177,
+          5.565123254248124,
+          5.589285906894107,
+          3.0487907327542136,
+          5.547450287104856,
+          5.735366345718176
+        ],
+        [
+          6.650031972772809,
+          4.421076983315083,
+          4.501133440917344,
+          3.3532096627721435,
+          4.421076983315088,
+          3.265627228607292
+        ],
+        [
+          6.672077114160108,
+          2.1278287075228906,
+          1.986711425583628,
+          4.357926428451804,
+          2.8847206478084653,
+          1.96771589080344
+        ],
+        [
+          6.6433359522690285,
+          4.08094171158818,
+          4.015597697678409,
+          4.845906184548299,
+          4.947928720773545,
+          2.2396490117874874
+        ],
+        [
+          6.284740842291176,
+          4.538627174633847,
+          4.501200382701162,
+          4.916748191024182,
+          5.290721192495169,
+          2.9880764426576185
+        ]
+      ],
+      "adjacent": [
+        [
+          3.855155148373411,
+          4.465344075809378,
+          4.423676766114012,
+          4.465344075809375,
+          4.836528421030095,
+          3.8560861573756577
+        ],
+        [
+          7.894826745499466,
+          6.979729458946016,
+          6.9866204091577515,
+          4.142944830866308,
+          6.958565535329998,
+          7.117683324190665
+        ],
+        [
+          7.90947467092313,
+          6.028287854293487,
+          6.093229428577563,
+          4.063151923226234,
+          6.028287854293489,
+          4.924269008328694
+        ],
+        [
+          7.947180233609704,
+          3.4596022471225187,
+          3.394734693563651,
+          4.199844925848521,
+          3.528835421283024,
+          3.5760330121133492
+        ],
+        [
+          7.954633936621115,
+          3.888940591091486,
+          3.846494317195932,
+          4.3278189689629825,
+          4.420488628586135,
+          3.38815970219476
+        ],
+        [
+          7.706424174928096,
+          4.163992504590527,
+          4.137955190389401,
+          4.393805214326341,
+          4.629295515942125,
+          3.593597166832305
+        ]
+      ]
+    },
+    "GR02": {
+      "natural_drift_db": 4.22780377473355,
+      "paired": [
+        [
+          0.0,
+          6.574438605932523,
+          6.534429477158495,
+          6.574438605932518,
+          6.991156503430738,
+          5.519266117155112
+        ],
+        [
+          6.708415039649373,
+          5.422521769427454,
+          5.44568731653596,
+          2.97839339981416,
+          5.364942407429866,
+          5.578697992707531
+        ],
+        [
+          6.701697778607799,
+          4.290706585090281,
+          4.359501229319763,
+          3.5517499188489654,
+          4.290706585090287,
+          3.5623501434220644
+        ],
+        [
+          6.63816525744664,
+          3.4403685529864254,
+          3.3318512841361287,
+          5.4618819321314875,
+          4.21301916427666,
+          3.089003938665143
+        ],
+        [
+          6.394203464780469,
+          5.593749585459043,
+          5.532913032978156,
+          6.336376510332871,
+          6.424060106327429,
+          3.8281209631383435
+        ],
+        [
+          6.344832408791028,
+          6.2512551219957,
+          6.204627760992296,
+          6.565943822017235,
+          6.887885883964229,
+          4.795035107073874
+        ]
+      ],
+      "adjacent": [
+        [
+          4.22780377473355,
+          5.732581261074025,
+          5.694304643657469,
+          5.732581261074022,
+          6.120688985155988,
+          4.821025350574181
+        ],
+        [
+          8.082962217134353,
+          6.969510281503321,
+          7.005134997744733,
+          4.85280752523392,
+          6.920980956146417,
+          7.102289521703796
+        ],
+        [
+          8.053798371316413,
+          6.243911219609621,
+          6.277733378290008,
+          5.15004688703658,
+          6.243911219609624,
+          5.102778950610677
+        ],
+        [
+          8.055499483350715,
+          3.768248222825746,
+          3.787109895746876,
+          5.047243582146353,
+          4.051507767659475,
+          3.5799061135222336
+        ],
+        [
+          7.841536852366005,
+          4.875360358766639,
+          4.834550957629615,
+          5.523740181039826,
+          5.590287982198558,
+          3.7882268594514925
+        ],
+        [
+          7.933589434962469,
+          5.438389084845548,
+          5.399924256769498,
+          5.725299959141978,
+          6.0221814970330385,
+          4.276466816332189
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,68 @@
+license_evidence: https://www.fisheries.noaa.gov/inport/item/80343
+recordings:
+- id: SanctSound_CI01_01_soundscape_20181106T132459Z
+  station_or_site: CI01
+  session_group: CI01_20181106
+  url: https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/ci01/sanctsound_ci01_01_sound_clips/data/SanctSound_CI01_01_soundscape_20181106T132459Z.wav?generation=1685133007169987
+  license: CC0-1.0
+  attribution: NOAA Office of National Marine Sanctuaries and U.S. Navy, SanctSound;
+    archived by NOAA NCEI.
+  fs_hz: 96000
+  format: wav
+  bytes: 960220
+  sha256: 00c7ced7f3717862fad7e85b7d68575a83d8854b565e3a76cd01322a062b7b57
+- id: SanctSound_CI02_01_soundscape_20181103T005547Z
+  station_or_site: CI02
+  session_group: CI02_20181103
+  url: https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/ci02/sanctsound_ci02_01_sound_clips/data/SanctSound_CI02_01_soundscape_20181103T005547Z.wav?generation=1685132936563884
+  license: CC0-1.0
+  attribution: NOAA Office of National Marine Sanctuaries and U.S. Navy, SanctSound;
+    archived by NOAA NCEI.
+  fs_hz: 96000
+  format: wav
+  bytes: 960236
+  sha256: 40d6b3a3c3a2093481adef1875f18147bc8e0c13801e1c422ee6706750b69177
+- id: SanctSound_FK01_04_soundscape_20200411T021250Z
+  station_or_site: FK01
+  session_group: FK01_20200411
+  url: https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/fk01/sanctsound_fk01_04_sound_clips/data/SanctSound_FK01_04_soundscape_20200411T021250Z.wav?generation=1685132670619879
+  license: CC0-1.0
+  attribution: NOAA Office of National Marine Sanctuaries and U.S. Navy, SanctSound;
+    archived by NOAA NCEI.
+  fs_hz: 48000
+  format: wav
+  bytes: 480228
+  sha256: bca85f8b209bc99653300693588a8f24659a47ccf507a3b800412ef55d6501f4
+- id: SanctSound_FK02_05_soundscape_20200812T030006Z
+  station_or_site: FK02
+  session_group: FK02_20200812
+  url: https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/fk02/sanctsound_fk02_05_sound_clips/data/SanctSound_FK02_05_soundscape_20200812T030006Z.wav?generation=1685132614962168
+  license: CC0-1.0
+  attribution: NOAA Office of National Marine Sanctuaries and U.S. Navy, SanctSound;
+    archived by NOAA NCEI.
+  fs_hz: 48000
+  format: wav
+  bytes: 480228
+  sha256: 9ca296a206922b00b070d5b16793e356a99c83684808f4a7fe899601455a4052
+- id: SanctSound_GR01_01_soundscape_20190131T101255Z
+  station_or_site: GR01
+  session_group: GR01_20190131
+  url: https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/gr01/sanctsound_gr01_01_sound_clips/data/SanctSound_GR01_01_soundscape_20190131T101255Z.wav?generation=1685132569800349
+  license: CC0-1.0
+  attribution: NOAA Office of National Marine Sanctuaries and U.S. Navy, SanctSound;
+    archived by NOAA NCEI.
+  fs_hz: 48000
+  format: wav
+  bytes: 480228
+  sha256: 8c15c0f3474667464473234d20aeeff80b26773b48304a5c429f9ea852a39ef6
+- id: SanctSound_GR02_02_soundscape_20190904T043140Z
+  station_or_site: GR02
+  session_group: GR02_20190904
+  url: https://storage.googleapis.com/noaa-passive-bioacoustic/sanctsound/products/sound_clips/gr02/sanctsound_gr02_02_sound_clips/data/SanctSound_GR02_02_soundscape_20190904T043140Z.wav?generation=1685132537522426
+  license: CC0-1.0
+  attribution: NOAA Office of National Marine Sanctuaries and U.S. Navy, SanctSound;
+    archived by NOAA NCEI.
+  fs_hz: 48000
+  format: wav
+  bytes: 480228
+  sha256: ddf2b79193a2fe5b71485e04ea1e8dc854e093ec4f5e2ea09e5974a5015bdc11

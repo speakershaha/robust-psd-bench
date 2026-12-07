@@ -7,6 +7,10 @@ artifacts:
 - path: results/stress-v0.3/failure_mode_heatmap.png
 - path: results/stress-v0.3/matched_pwin_control.png
 - path: results/stress-v0.3/stress_backgrounds.png
+- path: results/real-v0.4/summary.json
+- path: results/real-v0.4/provenance.json
+- path: results/real-v0.4/run.json
+- path: results/real-v0.4/real_sensor_comparison.png
 claims:
 - id: pilot_gap
   doc_path: docs/REPORT.md
@@ -145,4 +149,82 @@ claims:
   pattern: corresponding\ signed\ errors\ were\ ([−\-]?\d+\.\d+)
   artifact_path: results/stress-v0.3/summary.json
   json_path: matrix.white_stratified.lengths.16.oracle_support_signed
+  abs_tol: 5.0e-05
+- id: m4_drift
+  doc_path: docs/REPORT.md
+  pattern: Natural drift was ([\d.]+) dB
+  artifact_path: results/real-v0.4/summary.json
+  json_path: natural_drift_db
+  abs_tol: 5.0e-05
+- id: m4_paired_mean
+  doc_path: docs/REPORT.md
+  pattern: ^\| Mean\ Welch \| ([\d.]+) \|
+  artifact_path: results/real-v0.4/summary.json
+  json_path: paired.overall.mean.mae_db
+  abs_tol: 5.0e-05
+- id: m4_adjacent_mean
+  doc_path: docs/REPORT.md
+  pattern: ^\| Mean\ Welch \| [\d.]+ \| ([\d.]+) \|
+  artifact_path: results/real-v0.4/summary.json
+  json_path: adjacent.overall.mean.mae_db
+  abs_tol: 5.0e-05
+- id: m4_paired_median
+  doc_path: docs/REPORT.md
+  pattern: ^\| Median\ Welch \| ([\d.]+) \|
+  artifact_path: results/real-v0.4/summary.json
+  json_path: paired.overall.median.mae_db
+  abs_tol: 5.0e-05
+- id: m4_adjacent_median
+  doc_path: docs/REPORT.md
+  pattern: ^\| Median\ Welch \| [\d.]+ \| ([\d.]+) \|
+  artifact_path: results/real-v0.4/summary.json
+  json_path: adjacent.overall.median.mae_db
+  abs_tol: 5.0e-05
+- id: m4_paired_median_mean
+  doc_path: docs/REPORT.md
+  pattern: ^\| Median\-mean\ Welch \| ([\d.]+) \|
+  artifact_path: results/real-v0.4/summary.json
+  json_path: paired.overall.median_mean.mae_db
+  abs_tol: 5.0e-05
+- id: m4_adjacent_median_mean
+  doc_path: docs/REPORT.md
+  pattern: ^\| Median\-mean\ Welch \| [\d.]+ \| ([\d.]+) \|
+  artifact_path: results/real-v0.4/summary.json
+  json_path: adjacent.overall.median_mean.mae_db
+  abs_tol: 5.0e-05
+- id: m4_paired_schwock_oracle
+  doc_path: docs/REPORT.md
+  pattern: ^\| Schwock\ oracle \| ([\d.]+) \|
+  artifact_path: results/real-v0.4/summary.json
+  json_path: paired.overall.schwock_oracle.mae_db
+  abs_tol: 5.0e-05
+- id: m4_adjacent_schwock_oracle
+  doc_path: docs/REPORT.md
+  pattern: ^\| Schwock\ oracle \| [\d.]+ \| ([\d.]+) \|
+  artifact_path: results/real-v0.4/summary.json
+  json_path: adjacent.overall.schwock_oracle.mae_db
+  abs_tol: 5.0e-05
+- id: m4_paired_blind_mad
+  doc_path: docs/REPORT.md
+  pattern: ^\| Blind\ MAD \| ([\d.]+) \|
+  artifact_path: results/real-v0.4/summary.json
+  json_path: paired.overall.blind_mad.mae_db
+  abs_tol: 5.0e-05
+- id: m4_adjacent_blind_mad
+  doc_path: docs/REPORT.md
+  pattern: ^\| Blind\ MAD \| [\d.]+ \| ([\d.]+) \|
+  artifact_path: results/real-v0.4/summary.json
+  json_path: adjacent.overall.blind_mad.mae_db
+  abs_tol: 5.0e-05
+- id: m4_paired_utosf
+  doc_path: docs/REPORT.md
+  pattern: ^\| UTOSF \| ([\d.]+) \|
+  artifact_path: results/real-v0.4/summary.json
+  json_path: paired.overall.utosf.mae_db
+  abs_tol: 5.0e-05
+- id: m4_adjacent_utosf
+  doc_path: docs/REPORT.md
+  pattern: ^\| UTOSF \| [\d.]+ \| ([\d.]+) \|
+  artifact_path: results/real-v0.4/summary.json
+  json_path: adjacent.overall.utosf.mae_db
   abs_tol: 5.0e-05

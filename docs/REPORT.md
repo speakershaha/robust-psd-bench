@@ -40,3 +40,26 @@ The two traces in each pair share background, active sample count, total injecti
 |25/63|UTOSF|−0.5081|[−0.5318, −0.4841]|
 
 Intervals use 4000 resamples of 64 independent paired records per mask size. They describe these placements and contiguous masks. M4 should split real backgrounds by device or session, establish a background reference from held-out clean intervals, and measure the effect of drift on the blind energy detector before interpreting its occupancy estimates. [Configuration and seeds](../configs/m3_stress.yaml)
+
+## M4 · Real Public Sensor Semi-Synthetic Validation
+
+Six five-second mono WAV soundscape excerpts from the NOAA Office of National Marine Sanctuaries and U.S. Navy SanctSound project supply the observed background. CI01 and CI02 sampled at 96 kHz. FK01, FK02, GR01 and GR02 sampled at 48 kHz. We selected the first archive-listed soundscape WAV below one million bytes at each of these sites before scoring. NOAA NCEI archives the products under CC0-1.0. The manifest pins object generations, byte counts and SHA-256 digests. [NOAA data products and license](https://www.fisheries.noaa.gov/inport/item/80343) | [Recording manifest](../configs/real_data_manifest.yaml)
+
+After checksum verification, we converted samples to float64, removed the recording mean and partitioned each clip into consecutive disjoint pairs of 8192-sample segments. We required finite mono data, excluded flat pairs, and dropped incomplete tails. All 114 full pairs passed. Clean denotes the original recording, which can contain biological, vessel and other transient sounds. Each pair uses the first segment as the injection background. The paired reference is its own mean Welch PSD. The adjacent reference is the mean Welch PSD of the second segment. Natural drift was 3.3043 dB, including finite-record Welch variability.
+
+We held the six M3 estimators fixed (periodic Hann, 256 samples, hop 128, 63 frames). The oracle counts frames where taper-weighted injection power exceeds 0.25 times clean record variance. We scored mean absolute binwise dB error over [fs/16, 7fs/16]. This preserves the M3 fractional band at both sample rates. Background RMS uses the same band via a record-length FFT. The M3 conditional Poisson generator places a fixed count of non-overlapping bursts at random. For each positive length we reused the same Gaussian payload across placements within a record, scaled its active-sample RMS to ten times the measured background band RMS, and occupied exactly 256 samples (3.125%). Per-pair provenance includes the realized active INR and whole-record in-band INR. L=0 is an uninjected control.
+
+We averaged within sites, then weighted the six sites and six lengths equally, including the control. Each interval uses 4000 percentile bootstrap draws of six whole sites with replacement, pairing methods, lengths and references within every draw. The summary includes the paired differences against median Welch for both blind corrections.
+
+| Estimator | Paired MAE (dB) | Adjacent MAE (dB) |
+|---|---:|---:|
+| Mean Welch | 5.6829 | 6.6668 |
+| Median Welch | 3.9741 | 4.3890 |
+| Median-mean Welch | 3.9668 | 4.3888 |
+| Schwock oracle | 3.6163 | 3.9987 |
+| Blind MAD | 4.3425 | 4.6552 |
+| UTOSF | 3.3572 | 3.9769 |
+
+UTOSF improved on median Welch under both references. Blind MAD increased the average error under both. Six sites and one short excerpt per site limit inference about new deployments. M5 coverage experiments should sample more independent deployments and distinguish interval coverage from these finite-reference fidelity scores.
+
+![Paired spectral error by burst length and per-site gain over median Welch](../results/real-v0.4/real_sensor_comparison.png)

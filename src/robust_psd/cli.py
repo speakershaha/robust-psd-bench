@@ -70,6 +70,11 @@ def main(argv: list[str] | None = None) -> int:
     bench.add_argument("--output", type=Path, required=True)
     bench.add_argument("--plot", type=Path)
 
+    real = commands.add_parser("real", help="validate on verified sensor recordings")
+    real.add_argument("config", type=Path)
+    real.add_argument("--data-dir", type=Path, required=True)
+    real.add_argument("--output", type=Path, required=True)
+    real.add_argument("--plot", type=Path)
     stress = commands.add_parser("stress", help="run three paired stress experiments")
     stress.add_argument("config", type=Path)
     stress.add_argument("--output", type=Path, required=True)
@@ -84,6 +89,10 @@ def main(argv: list[str] | None = None) -> int:
             report = verify_claims(args.manifest, args.manifest.resolve().parent.parent)
             print(json.dumps(report, indent=2))
             return int(not report["passed"])
+        elif args.command == "real":
+            from .real_data import run_real
+
+            run_real(args.config, args.data_dir, args.output, args.plot)
         elif args.command == "stress":
             from .stress import run_stress
 

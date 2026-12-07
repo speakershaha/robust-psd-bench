@@ -5,7 +5,7 @@
 | M1 · Reproducible pilot | Complete | Isolated Python package, paired generator, immutable Round-1 records and independent spectral reconstruction. |
 | M2 · Prior baselines | Complete locally (v0.1.0) | Five estimators, locked blind detector, paired CIs, cross-platform CI definition and archived benchmark. |
 | M3 · Stress matrix | Complete locally (v0.3.0) | Colored backgrounds, random arrivals, blind UTOSF, duty × INR grid, matched support masks and claim audit. [Report](docs/REPORT.md) |
-| M4 · Sensor validation | Planned | Evaluate semi-synthetic bursts on real sensor backgrounds, with device- or session-level splits and documented data permissions. |
+| M4 · Sensor validation | Complete locally (v0.4.0) | Six SanctSound hydrophone sites, paired and adjacent references, station bootstrap and verified CC0 provenance. |
 | M5 · Q2 coverage | Planned | Evaluate interval coverage across registered regimes, publish THEORY.md and obtain human literature sign-off before submission. |
 
 ## M2 detector selection
