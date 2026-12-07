@@ -67,7 +67,7 @@ def main(out, queries, sources):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("output", type=Path)
-    parser.add_argument("--queries", type=Path, default=Path("config/queries.json"))
+    parser.add_argument("--queries", type=Path, default=Path("workbench/config/queries.json"))
     parser.add_argument("--sources", nargs="+", choices=["openalex", "arxiv", "crossref"],
                         default=["openalex", "arxiv", "crossref"])
     args = parser.parse_args()

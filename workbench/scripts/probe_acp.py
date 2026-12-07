@@ -27,7 +27,7 @@ if auth.returncode or "logged in using chatgpt" not in (auth.stdout + auth.stder
     raise SystemExit("ChatGPT login required")
 os.environ["CODEX_PATH"] = codex
 os.environ["PATH"] = str(bin_dir) + os.pathsep + os.environ["PATH"]
-client = ACPClient.from_rc_config(load_config("config.researchclaw.yaml"))
+client = ACPClient.from_rc_config(load_config("workbench/config/config.researchclaw.yaml"))
 client.config.cwd = str(tmp)
 client.config.session_name = "spectrum-" + args.output.name
 client.config.timeout_sec = 60

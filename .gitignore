@@ -36,3 +36,8 @@ node_modules/
 *.ckpt
 *.gguf
 
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/

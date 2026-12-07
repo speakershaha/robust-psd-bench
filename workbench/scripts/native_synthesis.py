@@ -14,7 +14,7 @@ from researchclaw.pipeline.stages import Stage, StageStatus
 parser = argparse.ArgumentParser()
 parser.add_argument("output", type=Path)
 parser.add_argument("--cards", type=Path, default=Path("docs/literature.md"))
-parser.add_argument("--config", type=Path, default=Path("config.researchclaw.yaml"))
+parser.add_argument("--config", type=Path, default=Path("workbench/config/config.researchclaw.yaml"))
 parser.add_argument("--focus", default="the two questions on burst layout and interval coverage",
                     help="which research questions in the supplied notes to synthesize")
 args = parser.parse_args()

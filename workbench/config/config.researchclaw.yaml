@@ -32,7 +32,7 @@ experiment:
   metric_key: band_mae_db
   metric_direction: minimize
   sandbox:
-    python_path: .venv/Scripts/python.exe
+    python_path: .local/workbench-venv/Scripts/python.exe
     gpu_required: false
   opencode:
     enabled: false

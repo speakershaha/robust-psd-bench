@@ -1,6 +1,6 @@
 param([string]$Python = "python", [switch]$WithAcp)
 $ErrorActionPreference = "Stop"
-$projectDir = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
+$projectDir = (Resolve-Path (Join-Path $PSScriptRoot "../..")).Path
 Push-Location $projectDir
 try {
     $revision = "be4ba4755bf1b52220f25e13b2293b5956590070"
@@ -26,25 +26,25 @@ try {
     if ($LASTEXITCODE -or $actual -ne $revision) { throw "Existing upstream directory does not match the pinned revision" }
     $changed = git -C $checkout status --porcelain --untracked-files=normal
     if ($LASTEXITCODE -or $changed) { throw "The upstream checkout contains local changes" }
-    $venvPython = ".venv/Scripts/python.exe"
+    $venvPython = ".local/workbench-venv/Scripts/python.exe"
     if (!(Test-Path -LiteralPath $venvPython)) {
-        & $Python -m venv .venv
+        & $Python -m venv .local/workbench-venv
         if ($LASTEXITCODE) { throw "Create an isolated Python 3.12 environment with -Python <interpreter>" }
     }
-    & $venvPython -c "import pathlib,sys; assert sys.version_info[:2]==(3,12) and pathlib.Path(sys.prefix).resolve()==pathlib.Path('.venv').resolve()"
+    & $venvPython -c "import pathlib,sys; assert sys.version_info[:2]==(3,12) and pathlib.Path(sys.prefix).resolve()==pathlib.Path('.local/workbench-venv').resolve()"
     if ($LASTEXITCODE) { throw "This lock was verified with project-local CPython 3.12" }
-    & $venvPython -m pip --disable-pip-version-check --retries 0 install -r requirements.lock.txt
+    & $venvPython -m pip --disable-pip-version-check --retries 0 install -r workbench/requirements.lock.txt
     if ($LASTEXITCODE) { throw "Locked dependency installation failed" }
     & $venvPython -m pip --disable-pip-version-check --retries 0 install --no-deps -e $checkout
     if ($LASTEXITCODE) { throw "Upstream installation failed" }
     & $venvPython -m pip check
     if ($LASTEXITCODE) { throw "Dependency check failed" }
-    & .venv/Scripts/researchclaw.exe validate --config config.researchclaw.yaml
+    & .local/workbench-venv/Scripts/researchclaw.exe validate --config workbench/config/config.researchclaw.yaml
     if ($LASTEXITCODE) { throw "Config validation failed" }
     if ($WithAcp) {
         $toolDir = ".local/acp-tools"
         New-Item -ItemType Directory -Force -Path $toolDir | Out-Null
-        Copy-Item -LiteralPath config/acp/package.json, config/acp/pnpm-lock.yaml -Destination $toolDir
+        Copy-Item -LiteralPath workbench/config/acp/package.json, workbench/config/acp/pnpm-lock.yaml -Destination $toolDir
         pnpm --dir $toolDir --config.fetch-retries=0 install --frozen-lockfile --ignore-scripts --no-optional
         if ($LASTEXITCODE) { throw "Local ACP installation failed" }
         & "$toolDir/node_modules/.bin/acpx.cmd" --version
