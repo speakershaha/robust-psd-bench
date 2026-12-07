@@ -1,31 +1,44 @@
+English | [简体中文](README_CN.md)
+
 # robust-psd-bench
 
-A benchmark for robust background power spectral density estimation under
-intermittent interference. The Round-1 pilot compares mean and bias-corrected
-median Welch on paired white-noise traces with equal interference duty and energy.
+How much does burst length change a background power spectral density (PSD) estimate when interference energy and sample duty stay fixed? This benchmark compares five Welch estimators on paired white-noise records. At 16 samples per burst, the blind energy correction reduces band MAE from 1.9110 to 0.9716 dB, even as it undercounts contaminated frames.
 
-## Install and reproduce
+![Band error and estimated versus true window occupancy across burst lengths](results/bench-v0.1/baselines_comparison.png)
 
-From the repository root, create a Python 3.11+ virtual environment and install the
-benchmark. The commands below use PowerShell.
+## Reproduce v0.1.0
 
-```powershell
-python -m venv .venv
-& .\.venv\Scripts\python.exe -m pip install -e '.[dev]'
-$rpsd = '.\.venv\Scripts\rpsd.exe'
-& $rpsd analyze results/pilot-01
-& $rpsd verify results/pilot-01
-& $rpsd run configs/round01_pilot.json --output runs/replay-01
-& $rpsd plot runs/replay-01 --output runs/replay-01/geometry.png
-& .\.venv\Scripts\python.exe -m pytest -v
+From the repository root in a Python 3.11+ virtual environment, choose a fresh output directory.
+
+```
+pip install -e ".[dev]"
+pytest
+rpsd bench configs/q1_baselines.yaml --output runs/q1 --plot runs/q1/comparison.png
 ```
 
-Use the path to your Python interpreter if `python` resolves to a Store shortcut.
-The replay requires a new output directory. `analyze` recomputes the diagnostic and
-summary from the CSV. `verify` reconstructs the exemplar spectra independently
-using NumPy FFTs and exponential order statistics. Both commands accept
-`--config` and default to `configs/round01_pilot.json` relative to the working
-directory. `analyze --plot PATH` also renders the recomputed summary.
+## Paired benchmark
 
-[Protocol](docs/protocol.md) · [Round-1 findings](docs/round-01.md) ·
-[Immutable benchmark archive](results/pilot-01/) · [Optional AI workbench](workbench/)
+Each of 128 test seeds generates one background and one interference payload. The layout varies by burst length. Each contaminated record has 256 active samples out of 8192, with interference RMS 8. Sampling is at 1024 Hz. A periodic Hann taper spans 256 samples with a 128-sample hop. The first five numeric columns give mean absolute log-spectral error across 64–448 Hz, in dB. The final columns give estimated and true frame occupancy and their mean absolute difference. L=0 is clean. Σ weights all nine conditions equally. Values shown to four decimal places. [Full precision and 95% seed-paired bootstrap intervals](results/bench-v0.1/summary.json)
+
+| L | Mean Welch | Median Welch | FINDCHIRP | Schwock (Oracle) | Blind MAD-Schwock | p̂ | p_win | MAE(p̂) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0 | 0.4446 | 0.6247 | 0.6124 | 0.6247 | 0.6360 | 0.0097 | 0.0000 | 0.0097 |
+| 1 | 4.7529 | 4.5443 | 4.5437 | 1.7356 | 4.4248 | 0.0186 | 1.0000 | 0.9814 |
+| 4 | 4.7116 | 3.9999 | 4.0303 | 2.2764 | 3.9388 | 0.0093 | 1.0000 | 0.9907 |
+| 8 | 4.6981 | 3.1409 | 3.2046 | 3.1345 | 2.9499 | 0.0283 | 0.8847 | 0.8564 |
+| 16 | 4.6944 | 1.9110 | 1.9553 | 4.3137 | 0.9716 | 0.3162 | 0.5064 | 0.1902 |
+| 32 | 4.6029 | 1.1320 | 1.1417 | 1.1983 | 0.7098 | 0.1966 | 0.2721 | 0.0758 |
+| 64 | 4.5569 | 0.8001 | 0.7940 | 0.7565 | 0.6480 | 0.1171 | 0.1544 | 0.0393 |
+| 128 | 4.4820 | 0.6963 | 0.6878 | 0.6567 | 0.6442 | 0.0804 | 0.0936 | 0.0167 |
+| 256 | 4.4133 | 0.6620 | 0.6516 | 0.6346 | 0.6394 | 0.0593 | 0.0629 | 0.0118 |
+| Σ | 4.1507 | 1.9457 | 1.9579 | 1.7034 | 1.7292 | 0.0928 | 0.4416 | 0.3524 |
+
+## Estimators and information access
+
+The blind interface accepts the observed trace, sampling rate and frame settings. Mean and median Welch aggregate all frames. FINDCHIRP alternates frames into two disjoint-within-group sets at 50% overlap, corrects each median for its group size and averages by group size. Blind MAD-Schwock flags frames whose log energy exceeds the median by 2.5 lower-tail scale units, with scale (median − Q25)/0.6745. Parameters were selected on train and validation seeds. [Selection data](ROADMAP.md)
+
+Only the oracle interface receives the fraction of frames containing nonzero tapered injection. Both Schwock variants correct the observed median using an interpolated exponential order statistic at the effective clean quantile. They cap the fraction at 0.48 (oracle) or 0.45 (blind). The oracle hits its cap on every test record at lengths 1, 4 and 8 and on 82.03% at length 16. The blind cap never activates. On clean controls the detector flags 0.97% of frames and all methods meet the ±0.30 dB signed-bias gate.
+
+At occupancy ≥50%, the background median can be unidentifiable. Nearly uniform contamination can raise the detector’s own baseline. Conversely, a small tapered injection can count toward occupancy while adding little spectral power. Exact exponential quantile expectations assume independent clean interior-bin powers and upper-tail separation. Overlapping frames, DC and Nyquist require separate treatment. The oracle supplies occupancy information and can overcorrect. The experiment covers synthetic stationary white noise. [Literature notes](docs/literature.md)
+
+[Roadmap](ROADMAP.md) · [Round-1 protocol](docs/protocol.md) · [Immutable pilot archive](results/pilot-01/) · [Optional workbench](workbench/README.md)

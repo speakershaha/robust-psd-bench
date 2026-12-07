@@ -1,0 +1,51 @@
+{
+  "config": {
+    "fs": 1024,
+    "n": 8192,
+    "window": 256,
+    "hop": 128,
+    "active_samples": 256,
+    "interference_rms": 8,
+    "band_hz": [
+      64,
+      448
+    ],
+    "train": {
+      "start": 10000,
+      "count": 48
+    },
+    "validation": {
+      "start": 20000,
+      "count": 32
+    },
+    "test": {
+      "start": 30000,
+      "count": 128
+    },
+    "lengths": [
+      1,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256
+    ],
+    "estimators": [
+      "mean",
+      "median",
+      "median_mean",
+      "schwock_oracle",
+      "blind_mad"
+    ],
+    "bootstrap_seed": 87421,
+    "bootstrap_draws": 5000
+  },
+  "python": "3.12.16",
+  "scipy": "1.18.1",
+  "numpy": "2.5.5",
+  "status": "done",
+  "time_budget_sec": 180.0,
+  "wall_seconds": 4.578000000008615
+}

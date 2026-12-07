@@ -65,9 +65,22 @@ def main(argv: list[str] | None = None) -> int:
     plot.add_argument("run_dir", type=Path)
     plot.add_argument("--output", type=Path, required=True)
 
+    bench = commands.add_parser("bench", help="compare paired PSD estimates")
+    bench.add_argument("config", type=Path)
+    bench.add_argument("--output", type=Path, required=True)
+    bench.add_argument("--plot", type=Path)
+
     args = parser.parse_args(argv)
     try:
-        if args.command == "run":
+        if args.command == "bench":
+            from .benchmark import run_benchmark
+
+            summary = run_benchmark(args.config, args.output)
+            if args.plot:
+                from .plotting import plot_baseline_comparison
+
+                plot_baseline_comparison(summary, args.plot)
+        elif args.command == "run":
             from .runner import run_round01_pilot
 
             run_round01_pilot(args.config, args.output)
