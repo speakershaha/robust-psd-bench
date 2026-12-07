@@ -2,6 +2,7 @@
 
 import inspect
 import json
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -111,7 +112,13 @@ def test_blind_estimator_signature(estimator):
 
 @pytest.mark.parametrize("command", ["analyze", "verify"])
 def test_archive_cli(command):
-    script = Path(sys.executable).with_name("rpsd.exe" if sys.platform == "win32" else "rpsd")
+    exe = "rpsd.exe" if sys.platform == "win32" else "rpsd"
+    python_dir = Path(sys.executable).parent
+    candidates = (python_dir / exe, python_dir / "Scripts" / exe)
+    script = next((path for path in candidates if path.is_file()), None)
+    if script is None:
+        script = shutil.which("rpsd")
+    assert script is not None, "The installed rpsd console script could not be found"
     result = subprocess.run(
         [str(script), command, "results/pilot-01"],
         cwd=ROOT, check=True, capture_output=True, text=True,
