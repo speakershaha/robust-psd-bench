@@ -70,9 +70,25 @@ def main(argv: list[str] | None = None) -> int:
     bench.add_argument("--output", type=Path, required=True)
     bench.add_argument("--plot", type=Path)
 
+    stress = commands.add_parser("stress", help="run three paired stress experiments")
+    stress.add_argument("config", type=Path)
+    stress.add_argument("--output", type=Path, required=True)
+    stress.add_argument("--plot-dir", type=Path)
+    audit = commands.add_parser("audit", help="check document claims against artifacts")
+    audit.add_argument("manifest", type=Path)
     args = parser.parse_args(argv)
     try:
-        if args.command == "bench":
+        if args.command == "audit":
+            from .audit import verify_claims
+
+            report = verify_claims(args.manifest, args.manifest.resolve().parent.parent)
+            print(json.dumps(report, indent=2))
+            return int(not report["passed"])
+        elif args.command == "stress":
+            from .stress import run_stress
+
+            run_stress(args.config, args.output, args.plot_dir)
+        elif args.command == "bench":
             from .benchmark import run_benchmark
 
             summary = run_benchmark(args.config, args.output)

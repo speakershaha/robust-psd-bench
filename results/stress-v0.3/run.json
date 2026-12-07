@@ -1,0 +1,49 @@
+{
+  "config": {
+    "seed": 307000,
+    "records": 48,
+    "paired_records": 64,
+    "bootstrap_draws": 4000,
+    "backgrounds": [
+      "white",
+      "ar2_colored",
+      "pink"
+    ],
+    "arrivals": [
+      "stratified",
+      "poisson"
+    ],
+    "lengths": [
+      0,
+      1,
+      4,
+      16,
+      64,
+      256
+    ],
+    "duties": [
+      0.015625,
+      0.03125,
+      0.0625,
+      0.125
+    ],
+    "inr_rms": [
+      1,
+      3.162,
+      10,
+      31.623
+    ],
+    "target_windows": [
+      16,
+      25
+    ],
+    "energy_threshold": 0.25,
+    "plots": true
+  },
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "rng": "PCG64",
+  "status": "done",
+  "wall_seconds": 8.34299999999348
+}

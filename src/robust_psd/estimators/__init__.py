@@ -7,9 +7,11 @@ from .baselines import (
     SchwockOracleWelchEstimator,
     quantile_bias_factor,
 )
+from .utosf import UTOSFWelchEstimator
 from .welch import MeanWelchEstimator, MedianWelchEstimator
 
 ESTIMATOR_REGISTRY = {
+    "utosf": UTOSFWelchEstimator,
     "mean": MeanWelchEstimator,
     "median": MedianWelchEstimator,
     "median_mean": MedianMeanWelchEstimator,
@@ -26,5 +28,6 @@ __all__ = [
     "MedianWelchEstimator",
     "OracleEstimator",
     "SchwockOracleWelchEstimator",
+    "UTOSFWelchEstimator",
     "quantile_bias_factor",
 ]

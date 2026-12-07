@@ -17,3 +17,5 @@ jobs:
       - run: pytest -v
       - run: rpsd verify results/pilot-01 --config configs/round01_pilot.json
       - run: rpsd bench configs/smoke.yaml --output runs/ci-smoke
+      - run: rpsd audit configs/report_claims.yaml
+      - run: rpsd stress configs/m3_smoke.yaml --output runs/ci-stress-smoke

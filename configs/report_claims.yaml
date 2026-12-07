@@ -1,0 +1,148 @@
+artifacts:
+- path: results/pilot-01/summary.json
+  sha256: 50f8361d6d80ce6c3a54022b95a78c2ee96d1b18a22fe7619824a4170eeeb5fd
+- path: results/bench-v0.1/summary.json
+- path: results/stress-v0.3/summary.json
+- path: results/stress-v0.3/run.json
+- path: results/stress-v0.3/failure_mode_heatmap.png
+- path: results/stress-v0.3/matched_pwin_control.png
+- path: results/stress-v0.3/stress_backgrounds.png
+claims:
+- id: pilot_gap
+  doc_path: docs/REPORT.md
+  pattern: 256\-sample\ bursts\ was\ \*\*([−\-]?\d+\.\d+)
+  artifact_path: results/pilot-01/summary.json
+  json_path: paired_gap_db
+  abs_tol: 5.0e-05
+- id: pilot_gain
+  doc_path: docs/REPORT.md
+  pattern: reduced\ absolute\ prediction\ error\ by\ \*\*([−\-]?\d+\.\d+)
+  artifact_path: results/pilot-01/summary.json
+  json_path: unseen_gain_db
+  abs_tol: 5.0e-05
+- id: pilot_low
+  doc_path: docs/REPORT.md
+  pattern: 95%\ record\-bootstrap\ interval\ ([−\-]?\d+\.\d+)
+  artifact_path: results/pilot-01/summary.json
+  json_path: paired_bootstrap_95_db.0
+  abs_tol: 5.0e-05
+- id: m2_oracle
+  doc_path: docs/REPORT.md
+  pattern: length\ 16,\ the\ support\ oracle\ had\ \*\*([−\-]?\d+\.\d+)
+  artifact_path: results/bench-v0.1/summary.json
+  json_path: test_conditions.4.schwock_oracle_mae_db
+  abs_tol: 5.0e-05
+- id: m2_median
+  doc_path: README.md
+  pattern: reduces\ band\ MAE\ from\ ([−\-]?\d+\.\d+)
+  artifact_path: results/bench-v0.1/summary.json
+  json_path: test_conditions.4.median_mae_db
+  abs_tol: 5.0e-05
+- id: m2_blind
+  doc_path: README.md
+  pattern: reduces\ band\ MAE\ from\ 1\.9110\ to\ ([−\-]?\d+\.\d+)
+  artifact_path: results/bench-v0.1/summary.json
+  json_path: test_conditions.4.blind_mad_mae_db
+  abs_tol: 5.0e-05
+- id: support
+  doc_path: docs/REPORT.md
+  pattern: any\ tapered\ injection\ was\ \*\*([−\-]?\d+\.\d+)
+  artifact_path: results/stress-v0.3/summary.json
+  json_path: matrix.white_stratified.lengths.16.p_support
+  abs_tol: 5.0e-05
+- id: energy
+  doc_path: docs/REPORT.md
+  pattern: reduced\ the\ fraction\ to\ \*\*([−\-]?\d+\.\d+)
+  artifact_path: results/stress-v0.3/summary.json
+  json_path: matrix.white_stratified.lengths.16.p_energy
+  abs_tol: 5.0e-05
+- id: oracle_support
+  doc_path: docs/REPORT.md
+  pattern: same\ records\ the\ support\ oracle\ had\ \*\*([−\-]?\d+\.\d+)
+  artifact_path: results/stress-v0.3/summary.json
+  json_path: matrix.white_stratified.lengths.16.oracle_support
+  abs_tol: 5.0e-05
+- id: oracle_energy
+  doc_path: docs/REPORT.md
+  pattern: energy\ oracle\ had\ \*\*([−\-]?\d+\.\d+)
+  artifact_path: results/stress-v0.3/summary.json
+  json_path: matrix.white_stratified.lengths.16.schwock_oracle
+  abs_tol: 5.0e-05
+- id: clean_utosf
+  doc_path: docs/REPORT.md
+  pattern: clean\ white\ records\ UTOSF\ had\ \*\*([−\-]?\d+\.\d+)
+  artifact_path: results/stress-v0.3/summary.json
+  json_path: matrix.white_stratified.lengths.0.utosf
+  abs_tol: 5.0e-05
+- id: clean_signed
+  doc_path: docs/REPORT.md
+  pattern: 0\.4492\ dB\*\*\ MAE\ and\ \*\*([−\-]?\d+\.\d+)
+  artifact_path: results/stress-v0.3/summary.json
+  json_path: matrix.white_stratified.lengths.0.utosf_signed
+  abs_tol: 5.0e-05
+- id: clean_median
+  doc_path: docs/REPORT.md
+  pattern: Median\ Welch\ had\ \*\*([−\-]?\d+\.\d+)
+  artifact_path: results/stress-v0.3/summary.json
+  json_path: matrix.white_stratified.lengths.0.median
+  abs_tol: 5.0e-05
+- id: l4_utosf
+  doc_path: docs/REPORT.md
+  pattern: stratified\ arrivals\ UTOSF\ reached\ ([−\-]?\d+\.\d+)
+  artifact_path: results/stress-v0.3/summary.json
+  json_path: matrix.white_stratified.lengths.4.utosf
+  abs_tol: 5.0e-05
+- id: gap_16_median
+  doc_path: docs/REPORT.md
+  pattern: \|16/63\|Median\|([−\-]?\d+\.\d+)
+  artifact_path: results/stress-v0.3/summary.json
+  json_path: paired.16.median.gap
+  abs_tol: 5.0e-05
+- id: gap_16_blind_mad
+  doc_path: docs/REPORT.md
+  pattern: \|16/63\|Blind\ MAD\|([−\-]?\d+\.\d+)
+  artifact_path: results/stress-v0.3/summary.json
+  json_path: paired.16.blind_mad.gap
+  abs_tol: 5.0e-05
+- id: gap_16_utosf
+  doc_path: docs/REPORT.md
+  pattern: \|16/63\|UTOSF\|([−\-]?\d+\.\d+)
+  artifact_path: results/stress-v0.3/summary.json
+  json_path: paired.16.utosf.gap
+  abs_tol: 5.0e-05
+- id: gap_25_median
+  doc_path: docs/REPORT.md
+  pattern: \|25/63\|Median\|([−\-]?\d+\.\d+)
+  artifact_path: results/stress-v0.3/summary.json
+  json_path: paired.25.median.gap
+  abs_tol: 5.0e-05
+- id: gap_25_blind_mad
+  doc_path: docs/REPORT.md
+  pattern: \|25/63\|Blind\ MAD\|([−\-]?\d+\.\d+)
+  artifact_path: results/stress-v0.3/summary.json
+  json_path: paired.25.blind_mad.gap
+  abs_tol: 5.0e-05
+- id: gap_25_utosf
+  doc_path: docs/REPORT.md
+  pattern: \|25/63\|UTOSF\|([−\-]?\d+\.\d+)
+  artifact_path: results/stress-v0.3/summary.json
+  json_path: paired.25.utosf.gap
+  abs_tol: 5.0e-05
+- id: phase_high_duty_occupancy
+  doc_path: docs/REPORT.md
+  pattern: the\ energy\ oracle\ counted\ ([−\-]?\d+\.\d+)
+  artifact_path: results/stress-v0.3/summary.json
+  json_path: phase.15.p_energy
+  abs_tol: 0.0005
+- id: phase_high_duty_utosf
+  doc_path: docs/REPORT.md
+  pattern: yet\ retained\ about\ ([−\-]?\d+\.\d+)
+  artifact_path: results/stress-v0.3/summary.json
+  json_path: phase.15.utosf
+  abs_tol: 0.005
+- id: signed_support
+  doc_path: docs/REPORT.md
+  pattern: corresponding\ signed\ errors\ were\ ([−\-]?\d+\.\d+)
+  artifact_path: results/stress-v0.3/summary.json
+  json_path: matrix.white_stratified.lengths.16.oracle_support_signed
+  abs_tol: 5.0e-05

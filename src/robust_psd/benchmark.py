@@ -23,12 +23,16 @@ from .runner import _save_json
 
 def _rows(cfg, split, estimators, taper):
     width, hop = cfg["window"], cfg["hop"]
+    threshold = cfg.get("energy_threshold")
+    if threshold is not None and (not math.isfinite(threshold) or threshold < 0):
+        raise ValueError("Expected finite nonnegative energy threshold")
     for seed in seed_range(cfg[split]):
         for length, trace, inj in generate_white_paired_record(
             cfg, seed, cfg["lengths"]
         ):
             frames = np.lib.stride_tricks.sliding_window_view(inj, width)[::hop]
-            fraction = float((frames * taper).any(axis=1).mean())
+            energy = ((frames * taper)**2).sum(axis=1) / (taper @ taper)
+            fraction = float((energy > (threshold or 0.0)).mean())
             row = {"split": split, "seed": seed, "length": length, "p_win": fraction}
             for name, estimator in estimators.items():
                 kwargs = {"nperseg": width, "noverlap": width - hop}

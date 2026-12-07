@@ -42,3 +42,12 @@ Only the oracle interface receives the fraction of frames containing nonzero tap
 At occupancy ≥50%, the background median can be unidentifiable. Nearly uniform contamination can raise the detector’s own baseline. Conversely, a small tapered injection can count toward occupancy while adding little spectral power. Exact exponential quantile expectations assume independent clean interior-bin powers and upper-tail separation. Overlapping frames, DC and Nyquist require separate treatment. The oracle supplies occupancy information and can overcorrect. The experiment covers synthetic stationary white noise. [Literature notes](docs/literature.md)
 
 [Roadmap](ROADMAP.md) · [Round-1 protocol](docs/protocol.md) · [Immutable pilot archive](results/pilot-01/) · [Optional workbench](workbench/README.md)
+
+## M3 stress benchmark (v0.3.0)
+
+Compare UTOSF with five Welch baselines under colored noise and random burst arrivals. The phase diagram and matched-occupancy control quantify when blind estimators lose accuracy. [Empirical report](docs/REPORT.md)
+
+```
+rpsd stress configs/m3_stress.yaml --output runs/m3
+rpsd audit configs/report_claims.yaml
+```

@@ -42,3 +42,12 @@ rpsd bench configs/q1_baselines.yaml --output runs/q1 --plot runs/q1/comparison.
 受扰窗口比例达到 50% 时，背景中位数可能无法识别。普遍受扰会抬升检测器自身的基线；靠近窗边缘的微弱干扰也会计入真实占用率，但对谱功率贡献很小。指数次序统计量公式依赖干净频点功率独立及干扰占据上尾的假设。重叠窗口、直流与奈奎斯特频点需单独分析。已知占用率的校正也可能过强。本实验覆盖合成平稳白噪声。[文献记录](docs/literature.md)
 
 [路线图](ROADMAP.md) · [第一轮协议](docs/protocol.md) · [历史归档](results/pilot-01/) · [可选工作台](workbench/README.md)
+
+## M3 压力测试（v0.3.0）
+
+M3 比较 UTOSF 与五种 Welch 基线，覆盖有色背景、随机到达、占空比与干扰强度，并在窗污染掩码完全相同的条件下比较两种突发位置。[实验报告](docs/REPORT.md)
+
+```
+rpsd stress configs/m3_stress.yaml --output runs/m3
+rpsd audit configs/report_claims.yaml
+```

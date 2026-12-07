@@ -1,0 +1,12 @@
+seed: 407000
+records: 2
+paired_records: 2
+bootstrap_draws: 32
+backgrounds: [white, ar2_colored, pink]
+arrivals: [stratified, poisson]
+lengths: [0, 16]
+duties: [0.03125]
+inr_rms: [1]
+target_windows: [16, 25]
+energy_threshold: 0.25
+plots: false
