@@ -2,6 +2,9 @@ English | [简体中文](README_CN.md)
 
 # robust-psd-bench · v0.5.0
 
+[![Benchmark checks](https://github.com/speakershaha/robust-psd-bench/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/speakershaha/robust-psd-bench/actions/workflows/ci.yml)
+[![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 ## Five empirical studies
 
 - **M1 · Round-1 pilot.** At fixed duty and injection energy, fragmenting a 256-sample burst into single samples increased median-Welch band MAE by 3.8823 dB.
@@ -11,6 +14,8 @@ English | [简体中文](README_CN.md)
 - **M5 · Confidence intervals.** At 75% overlap and AR(2) pole radius 0.95, nominal convolved peak coverage was 0.9050 and equivalent-count coverage was 0.9583. The finite Hann window attenuated the target peak by 0.277 dB.
 
 [Empirical report](docs/REPORT.md) · [Mathematical reference](docs/THEORY.md) · [Literature and human review](docs/literature.md) · [Roadmap](ROADMAP.md) · [Citation](CITATION.cff) · [Optional workbench](workbench/README.md)
+
+speakershaha reviewed and signed off on papers A–E against the primary texts on 2026-12-07.
 
 ![Band error and estimated versus true window occupancy across burst lengths](results/bench-v0.1/baselines_comparison.png)
 

@@ -2,6 +2,9 @@
 
 # robust-psd-bench · v0.5.0
 
+[![基准验证](https://github.com/speakershaha/robust-psd-bench/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/speakershaha/robust-psd-bench/actions/workflows/ci.yml)
+[![MIT 许可证](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 ## 五组实验结果
 
 - **M1 · 配对先导实验。** 在样本占空比和总干扰能量固定时，把 256 点突发拆成单点突发，中位数 Welch 的频带 MAE 增加 3.8823 dB。
@@ -11,6 +14,8 @@
 - **M5 · 点态区间覆盖。** AR(2) 极点半径为 0.95、重叠率为 75% 时，名义区间对窗卷积峰值的覆盖率为 90.50%，等效窗数修正后为 95.83%。窗平滑使峰值降低 0.277 dB。
 
 [实验报告](docs/REPORT.md) · [数学推导](docs/THEORY.md) · [文献与人工复核](docs/literature.md) · [路线图](ROADMAP.md) · [引用信息](CITATION.cff) · [可选工作台](workbench/README.md)
+
+speakershaha 于 2026-12-07 对照原文完成人工复核并签核文献 A–E。
 
 ![各突发长度下的谱误差、受扰窗口估计比例与真实比例](results/bench-v0.1/baselines_comparison.png)
 

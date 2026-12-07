@@ -5,4 +5,6 @@ version: "0.5.0"
 type: software
 license: MIT
 authors:
-  - name: robust-psd-bench contributors
+  - name: speakershaha
+repository-code: "https://github.com/speakershaha/robust-psd-bench"
+url: "https://github.com/speakershaha/robust-psd-bench"

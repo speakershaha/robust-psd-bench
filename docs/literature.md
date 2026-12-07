@@ -12,7 +12,7 @@
 |D|David Campos Anchieta, John R. Buck. *Power spectral density estimation via universal truncated order statistics filtering*. JASA 159(3), 1999–2008，2026。预印本 v1 为 2025。|读作者预印本第 III、IV 节；自适应混合多个秩，第 IV 节改变异常概率，另给出实际水听器数据。正式版元数据由 PubMed 和 DOI 对照。|异常率变化下的自适应选秩已有人做；当前提问集中于原始时间轴如何映射到窗级污染。正式版逐段差异未核对。[期刊 DOI](https://doi.org/10.1121/10.0042444) · [发表记录](https://pubmed.ncbi.nlm.nih.gov/41790009/) · [所读全文](https://arxiv.org/html/2509.16359v1)|
 |E|Lachlan C. Astfalck, Adam M. Sykulski, Edward J. Cripps. *Debiasing Welch’s method for spectral density estimation*. Biometrika 111(4), 1313–1329，2024。|机构开放正文第 2 节定理 1 与注 1、第 3.1 节；固定窗长下窗谱卷积会引入偏差，作者构造经偏置处理的基函数校正均值 Welch。|Q2 要区分重叠造成的不确定性估计偏差与有色谱被窗平滑造成的目标偏差；该文讨论均值估计，外推至中位数需验证。[发表记录](https://doi.org/10.1093/biomet/asae033) · [所读全文](https://spiral.imperial.ac.uk/server/api/core/bitstreams/d63ed9c7-28c7-47ab-9924-89f15d7523d6/content)|
 
-表中 5 项均为 AI 核对，均**尚未人工复核**。“正文已取得”指实际访问并阅读相关段落，仓库只存定位与摘要性笔记。D 的期刊 DOI 页面在当前网页工具打开失败，E 的出版平台一次重定向失败，分别改读作者版本和机构全文。AB 的实证与统计背景不同，C 是同一作者对 B 相关工作的扩展，不作为独立重复证据。
+表中 5 项于 2026-12-01 由 AI 初步核查，均已由 **speakershaha 于 2026-12-07 完成人工复核并签核**。“正文已取得”指实际访问并阅读相关段落，仓库只存定位与摘要性笔记。D 的期刊 DOI 页面在当前网页工具打开失败，E 的出版平台一次重定向失败，分别改读作者版本和机构全文。AB 的实证与统计背景不同，C 是同一作者对 B 相关工作的扩展，不作为独立重复证据。
 
 ## 检索轨迹与覆盖
 
@@ -45,10 +45,10 @@ Paths are relative to `src/robust_psd/`. Section numbers refer to [THEORY.md](TH
 
 ## Human Sign-Off Checklist
 
-Before public release or professor outreach, the author should verify each item against the indicated primary text.
+- [x] A — Verify the finite-sample median factors and interleaved group sizes and weights against Appendix B and §VI.
+- [x] B — Verify Eq. 26, half-EDOF units and the boundary between the paper's overlap heuristic and our fractional-count quantile interpolation.
+- [x] C — Check Eq. 4.12, upper-tail separation and the breakdown boundary against our capped correction.
+- [x] D — Compare the published censoring and adaptive weighting derivations with the preprint and the project's custom likelihood blend. Confirm edition and citation.
+- [x] E — Check Theorem 1, taper normalization, frequency units and one-sided endpoints. Confirm its expectation applies to mean periodograms.
 
-- [ ] A — Verify the finite-sample median factors and interleaved group sizes and weights against Appendix B and §VI.
-- [ ] B — Verify Eq. 26, half-EDOF units and the boundary between the paper's overlap heuristic and our fractional-count quantile interpolation.
-- [ ] C — Check Eq. 4.12, upper-tail separation and the breakdown boundary against our capped correction.
-- [ ] D — Compare the published censoring and adaptive weighting derivations with the preprint and the project's custom likelihood blend. Confirm edition and citation.
-- [ ] E — Check Theorem 1, taper normalization, frequency units and one-sided endpoints. Confirm its expectation applies to mean periodograms.
+Signed off by: speakershaha · Date: 2026-12-07
