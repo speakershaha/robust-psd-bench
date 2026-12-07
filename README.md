@@ -1,8 +1,16 @@
 English | [简体中文](README_CN.md)
 
-# robust-psd-bench
+# robust-psd-bench · v0.5.0
 
-How much does burst length change a background power spectral density (PSD) estimate when interference energy and sample duty stay fixed? This benchmark compares five Welch estimators on paired white-noise records. At 16 samples per burst, the blind energy correction reduces band MAE from 1.9110 to 0.9716 dB, even as it undercounts contaminated frames.
+## Five empirical studies
+
+- **M1 · Round-1 pilot.** At fixed duty and injection energy, fragmenting a 256-sample burst into single samples increased median-Welch band MAE by 3.8823 dB.
+- **M2 · Prior baselines.** At burst length 16, the blind correction reduces band MAE from 1.9110 to 0.9716 dB. Counting every touched frame drove the oracle to 4.3137 dB.
+- **M3 · Stress matrix.** With identical 16/63 frame support masks, concentrating the injection reduced median-Welch MAE by 0.5923 dB relative to dispersing it. Window occupancy alone cannot describe placement.
+- **M4 · Real hydrophones.** On six NOAA/Navy SanctSound CC0 sites with synthetic injections, UTOSF achieved the lowest overall MAE under both references (3.3572 dB paired, 3.9769 dB adjacent). Blind MAD improved on the synthetic length-16 baseline but lost to median Welch on the real-site average.
+- **M5 · Confidence intervals.** At 75% overlap and AR(2) pole radius 0.95, nominal convolved peak coverage was 0.9050 and equivalent-count coverage was 0.9583. The finite Hann window attenuated the target peak by 0.277 dB.
+
+[Empirical report](docs/REPORT.md) · [Mathematical reference](docs/THEORY.md) · [Literature and human review](docs/literature.md) · [Roadmap](ROADMAP.md) · [Citation](CITATION.cff) · [Optional workbench](workbench/README.md)
 
 ![Band error and estimated versus true window occupancy across burst lengths](results/bench-v0.1/baselines_comparison.png)
 
@@ -17,13 +25,14 @@ python scripts/fetch_real_data.py --manifest configs/real_data_manifest.yaml --o
 rpsd real configs/m4_real_semi_synth.yaml --data-dir data/raw --output outputs/real --plot outputs/real/real_sensor_comparison.png
 ```
 
-## Reproduce v0.1.0
+## Reproduce the baseline and coverage studies
 
 From the repository root in a Python 3.11+ virtual environment, choose a fresh output directory.
 
 ```
 pip install -e ".[dev]"
 pytest
+rpsd coverage configs/m5_q2_coverage.yaml --output runs/q2 --plot runs/q2/coverage.png
 rpsd bench configs/q1_baselines.yaml --output runs/q1 --plot runs/q1/comparison.png
 ```
 

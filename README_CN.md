@@ -1,8 +1,16 @@
 [English](README.md) | 简体中文
 
-# robust-psd-bench
+# robust-psd-bench · v0.5.0
 
-干扰总能量和受扰样本数相同，突发长度如何影响背景功率谱密度（PSD）估计？本项目在配对白噪声记录上比较五种 Welch 方法。突发长度为 16 时，盲校正把频带平均绝对误差从 1.9110 降到 0.9716 dB，同时仍低估了受扰窗口比例。
+## 五组实验结果
+
+- **M1 · 配对先导实验。** 在样本占空比和总干扰能量固定时，把 256 点突发拆成单点突发，中位数 Welch 的频带 MAE 增加 3.8823 dB。
+- **M2 · 基线比较。** 突发长度为 16 时，盲校正将 MAE 从 1.9110 降至 0.9716 dB。把所有接触干扰的窗口计入占用率，oracle 的误差达到 4.3137 dB。
+- **M3 · 压力矩阵。** 两种布局的受扰窗口掩码完全相同（16/63），集中布局仍比分散布局降低中位数 Welch 误差 0.5923 dB。
+- **M4 · 真实水听器。** 在 NOAA 与美国海军 SanctSound 的六个 CC0 站点录音中注入干扰，UTOSF 在同段和相邻段参考下总体误差最低，分别为 3.3572 和 3.9769 dB。盲 MAD 在合成长度 16 条件上的优势没有延续到真实站点总体平均。
+- **M5 · 点态区间覆盖。** AR(2) 极点半径为 0.95、重叠率为 75% 时，名义区间对窗卷积峰值的覆盖率为 90.50%，等效窗数修正后为 95.83%。窗平滑使峰值降低 0.277 dB。
+
+[实验报告](docs/REPORT.md) · [数学推导](docs/THEORY.md) · [文献与人工复核](docs/literature.md) · [路线图](ROADMAP.md) · [引用信息](CITATION.cff) · [可选工作台](workbench/README.md)
 
 ![各突发长度下的谱误差、受扰窗口估计比例与真实比例](results/bench-v0.1/baselines_comparison.png)
 
@@ -10,13 +18,14 @@
 
 M4 将固定参数的六种估计器用于 NOAA 与美国海军 SanctSound 项目六个站点的水听器录音。在同段和相邻段两种参考谱下，UTOSF 的总体误差均低于中位数 Welch。置信区间按站点重采样。[实验方法与局限](docs/REPORT.md#m4--real-public-sensor-semi-synthetic-validation)
 
-## 复现 v0.1.0
+## 复现基线与覆盖率实验
 
 在仓库根目录使用 Python 3.11 或更高版本的虚拟环境，输出目录须为新目录。
 
 ```
 pip install -e ".[dev]"
 pytest
+rpsd coverage configs/m5_q2_coverage.yaml --output runs/q2 --plot runs/q2/coverage.png
 rpsd bench configs/q1_baselines.yaml --output runs/q1 --plot runs/q1/comparison.png
 ```
 

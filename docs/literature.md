@@ -30,3 +30,25 @@
 只把能定位到正文的技术论断用于筛选。通用索引采用排名截断，未返回总体命中数。继续判断独立贡献时，优先追溯 C 的式 (4.12)、D 的固定秩与混合秩基线，并搜索窗口污染占比和间歇占空比分离的实验。
 
 本机的 arXiv 标题检索返回 4 行（3 式，各自为 1、1、2 行）；Crossref 的题名/书目检索返回 15 行。两源返回集有重叠，且含低相关题名，这些行不等于纳入论文数。OpenAlex 首式被限流，另外两式随即停止。精确语法、数据库返回的原始排名与调阅日期见[查询配置](../workbench/config/queries.json)、[arXiv 记录](../evidence/arxiv-01)、[Crossref 记录](../evidence/crossref-01)与[限流记录](../evidence/openalex-01/provider.log)。
+
+## Literature-to-Code Cross-Reference Table
+
+Paths are relative to `src/robust_psd/`. Section numbers refer to [THEORY.md](THEORY.md).
+
+| Paper | Implemented connection | Theory |
+|---|---|---|
+| A · Allen et al. | `estimators/welch.py:median_bias_factor`, `estimators/baselines.py:MedianMeanWelchEstimator.estimate` | §§2–3 |
+| B · Schwock & Abadi | `estimators/baselines.py:quantile_bias_factor`, `coverage.py:equivalent_dof`, `coverage.py:_limits` | §§2, 6 |
+| C · Schwock | `estimators/baselines.py:_correct`, `BlindMadSchwockWelchEstimator.estimate` in the same file | §4 |
+| D · Anchieta & Buck | `estimators/utosf.py:tlosf_psd`, `UTOSFWelchEstimator.estimate` in the same file (project-specific rank blending) | §5 |
+| E · Astfalck et al. | `coverage.py:ar2_autocovariance`, `coverage.py:window_convolved_psd` | §6 |
+
+## Human Sign-Off Checklist
+
+Before public release or professor outreach, the author should verify each item against the indicated primary text.
+
+- [ ] A — Verify the finite-sample median factors and interleaved group sizes and weights against Appendix B and §VI.
+- [ ] B — Verify Eq. 26, half-EDOF units and the boundary between the paper's overlap heuristic and our fractional-count quantile interpolation.
+- [ ] C — Check Eq. 4.12, upper-tail separation and the breakdown boundary against our capped correction.
+- [ ] D — Compare the published censoring and adaptive weighting derivations with the preprint and the project's custom likelihood blend. Confirm edition and citation.
+- [ ] E — Check Theorem 1, taper normalization, frequency units and one-sided endpoints. Confirm its expectation applies to mean periodograms.

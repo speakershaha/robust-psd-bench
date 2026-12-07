@@ -6,7 +6,9 @@
 | M2 · Prior baselines | Complete locally (v0.1.0) | Five estimators, locked blind detector, paired CIs, cross-platform CI definition and archived benchmark. |
 | M3 · Stress matrix | Complete locally (v0.3.0) | Colored backgrounds, random arrivals, blind UTOSF, duty × INR grid, matched support masks and claim audit. [Report](docs/REPORT.md) |
 | M4 · Sensor validation | Complete locally (v0.4.0) | Six SanctSound hydrophone sites, paired and adjacent references, station bootstrap and verified CC0 provenance. |
-| M5 · Q2 coverage | Planned | Evaluate interval coverage across registered regimes, publish THEORY.md and obtain human literature sign-off before submission. |
+| M5 · Q2 coverage | Complete locally (v0.5.0) | Short-record CI coverage, analytical targets, theory and citation metadata. Human review pending. |
+
+Phase 1 (M1–M2) and Phase 2 (M3–M5) are complete locally. Phase 3 (v1.0) is optional future work: independent deployment replication after author review.
 
 ## M2 detector selection
 

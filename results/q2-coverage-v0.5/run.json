@@ -1,0 +1,29 @@
+{
+  "config": {
+    "n": 1024,
+    "nperseg": 256,
+    "fs": 1024,
+    "processes": {
+      "white": 0,
+      "ar2_r080": 0.8,
+      "ar2_r095": 0.95
+    },
+    "overlaps": [
+      0.0,
+      0.5,
+      0.75
+    ],
+    "records": {
+      "calibration": 400,
+      "test": 600
+    },
+    "seeds": {
+      "calibration": 51001,
+      "test": 52001
+    }
+  },
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "python": "3.12.16",
+  "rng": "PCG64 SeedSequence([split seed, process index]); burn-in 2048"
+}

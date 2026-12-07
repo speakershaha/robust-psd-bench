@@ -63,3 +63,55 @@ We averaged within sites, then weighted the six sites and six lengths equally, i
 UTOSF improved on median Welch under both references. Blind MAD increased the average error under both. Six sites and one short excerpt per site limit inference about new deployments. M5 coverage experiments should sample more independent deployments and distinguish interval coverage from these finite-reference fidelity scores.
 
 ![Paired spectral error by burst length and per-site gain over median Welch](../results/real-v0.4/real_sensor_comparison.png)
+
+## M5 · Q2 Pointwise 95% CI Coverage on Short Colored AR(2) Records
+
+Each record contains 1024 stationary Gaussian samples (2048-sample filter warm-up). Periodic Hann frames have length 256. Calibration uses 400 independent records per process and testing uses 600 others. Within each split, the three overlaps share records. The peak bin is 204 Hz at 1024 Hz sampling, including the white control. The flat band contains 26 bins from 360 to 460 Hz. Empirical calibration estimates two ratio quantiles **per bin** against the convolved target. Both targets are scored against identical interval endpoints. Calibration is process-specific and assumes access to the model.
+
+![Pointwise peak coverage by overlap, analytical target and interval construction](../results/q2-coverage-v0.5/q2_ci_coverage.png)
+
+### Dependence and smoothing
+
+At 75% overlap the 13 frames yield 7.030 equivalent independent segments. For the narrow resonance, nominal convolved peak coverage was 0.9050 and equivalent-count coverage was 0.9583. This comparison holds the target fixed. Residual coverage error can also reflect the approximate exponential model and finite test sampling. At 95% coverage the binomial standard error for 600 independent test records is about 0.9 percentage points, conditional on fitted limits. Calibration sampling adds uncertainty.
+
+| Process | Peak smoothing, dB (convolved / true) |
+|---|---:|
+| white | 0.000000 |
+| ar2_r080 | -0.017006 |
+| ar2_r095 | -0.276962 |
+
+Holding the intervals fixed isolates the change from switching targets. Smoothing lowers the narrow resonant peak. The measured change in two-sided coverage can have either sign depending on which endpoint misses.
+
+### Peak results
+
+Each entry gives true / convolved coverage (%) followed by median interval width (dB). Flat-band entries average per-bin hit rates, with full per-bin results in the archive.
+
+| Process | Overlap | Nominal | Equivalent count | Empirical calibration |
+|---|---:|---:|---:|---:|
+| white | 0% | 95.67 / 95.67 · 10.743 | 95.67 / 95.67 · 10.743 | 93.50 / 93.50 · 10.431 |
+| white | 50% | 93.67 / 93.67 · 9.202 | 93.67 / 93.67 · 9.186 | 92.83 / 92.83 · 9.254 |
+| white | 75% | 89.67 / 89.67 · 6.786 | 96.00 / 96.00 · 9.167 | 95.33 / 95.33 · 8.050 |
+| ar2_r080 | 0% | 94.83 / 94.83 · 10.743 | 94.83 / 94.83 · 10.743 | 95.33 / 95.50 · 11.100 |
+| ar2_r080 | 50% | 94.00 / 94.00 · 9.202 | 94.00 / 94.00 · 9.186 | 94.00 / 94.00 · 9.191 |
+| ar2_r080 | 75% | 89.17 / 89.00 · 6.786 | 96.00 / 96.00 · 9.167 | 94.17 / 94.00 · 8.015 |
+| ar2_r095 | 0% | 95.33 / 94.83 · 10.743 | 95.33 / 94.83 · 10.743 | 94.83 / 94.50 · 10.442 |
+| ar2_r095 | 50% | 95.17 / 94.33 · 9.202 | 95.17 / 94.33 · 9.186 | 93.67 / 93.50 · 8.628 |
+| ar2_r095 | 75% | 90.67 / 90.50 · 6.786 | 96.50 / 95.83 · 9.167 | 93.50 / 94.00 · 7.646 |
+
+### Flat results
+
+Each entry gives true / convolved coverage (%) followed by median interval width (dB). Flat-band entries average per-bin hit rates, with full per-bin results in the archive.
+
+| Process | Overlap | Nominal | Equivalent count | Empirical calibration |
+|---|---:|---:|---:|---:|
+| white | 0% | 95.40 / 95.40 · 10.743 | 95.40 / 95.40 · 10.743 | 94.67 / 94.67 · 10.432 |
+| white | 50% | 94.76 / 94.76 · 9.202 | 94.72 / 94.72 · 9.186 | 94.92 / 94.92 · 9.352 |
+| white | 75% | 89.38 / 89.38 · 6.786 | 96.34 / 96.34 · 9.167 | 94.51 / 94.51 · 8.050 |
+| ar2_r080 | 0% | 95.08 / 95.10 · 10.743 | 95.08 / 95.10 · 10.743 | 94.39 / 94.39 · 10.517 |
+| ar2_r080 | 50% | 94.85 / 94.85 · 9.202 | 94.81 / 94.81 · 9.186 | 94.19 / 94.19 · 8.996 |
+| ar2_r080 | 75% | 89.29 / 89.31 · 6.786 | 96.79 / 96.79 · 9.167 | 93.90 / 93.91 · 7.982 |
+| ar2_r095 | 0% | 94.87 / 94.88 · 10.743 | 94.87 / 94.88 · 10.743 | 94.83 / 94.83 · 10.867 |
+| ar2_r095 | 50% | 94.49 / 94.49 · 9.202 | 94.42 / 94.43 · 9.186 | 94.29 / 94.30 · 9.091 |
+| ar2_r095 | 75% | 89.22 / 89.21 · 6.786 | 96.40 / 96.40 · 9.167 | 94.44 / 94.44 · 8.041 |
+
+[Full precision](../results/q2-coverage-v0.5/summary.json) · [Study configuration](../configs/m5_q2_coverage.yaml) · [Interval derivation](THEORY.md)

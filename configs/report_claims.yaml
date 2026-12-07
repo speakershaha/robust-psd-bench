@@ -11,6 +11,9 @@ artifacts:
 - path: results/real-v0.4/provenance.json
 - path: results/real-v0.4/run.json
 - path: results/real-v0.4/real_sensor_comparison.png
+- path: results/q2-coverage-v0.5/summary.json
+- path: results/q2-coverage-v0.5/run.json
+- path: results/q2-coverage-v0.5/q2_ci_coverage.png
 claims:
 - id: pilot_gap
   doc_path: docs/REPORT.md
@@ -227,4 +230,28 @@ claims:
   pattern: ^\| UTOSF \| [\d.]+ \| ([\d.]+) \|
   artifact_path: results/real-v0.4/summary.json
   json_path: adjacent.overall.utosf.mae_db
+  abs_tol: 5.0e-05
+- id: m5_REA_nominal
+  doc_path: README.md
+  pattern: nominal convolved peak coverage was (\d+\.\d+)
+  artifact_path: results/q2-coverage-v0.5/summary.json
+  json_path: ar2_r095.overlaps.75.nominal.peak.conv
+  abs_tol: 5.0e-05
+- id: m5_REA_equivalent_dof
+  doc_path: README.md
+  pattern: equivalent-count coverage was (\d+\.\d+)
+  artifact_path: results/q2-coverage-v0.5/summary.json
+  json_path: ar2_r095.overlaps.75.equivalent_dof.peak.conv
+  abs_tol: 5.0e-05
+- id: m5_REP_nominal
+  doc_path: docs/REPORT.md
+  pattern: nominal convolved peak coverage was (\d+\.\d+)
+  artifact_path: results/q2-coverage-v0.5/summary.json
+  json_path: ar2_r095.overlaps.75.nominal.peak.conv
+  abs_tol: 5.0e-05
+- id: m5_REP_equivalent_dof
+  doc_path: docs/REPORT.md
+  pattern: equivalent-count coverage was (\d+\.\d+)
+  artifact_path: results/q2-coverage-v0.5/summary.json
+  json_path: ar2_r095.overlaps.75.equivalent_dof.peak.conv
   abs_tol: 5.0e-05

@@ -19,3 +19,4 @@ jobs:
       - run: rpsd bench configs/smoke.yaml --output runs/ci-smoke
       - run: rpsd audit configs/report_claims.yaml
       - run: rpsd stress configs/m3_smoke.yaml --output runs/ci-stress-smoke
+      - run: rpsd coverage configs/m5_q2_smoke.yaml --output runs/ci-q2-smoke

@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use the benchmark or its results."
+title: robust-psd-bench
+version: "0.5.0"
+type: software
+license: MIT
+authors:
+  - name: robust-psd-bench contributors

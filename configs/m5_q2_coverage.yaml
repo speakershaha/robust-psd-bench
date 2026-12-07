@@ -1,0 +1,7 @@
+n: 1024
+nperseg: 256
+fs: 1024
+processes: {white: 0, ar2_r080: 0.80, ar2_r095: 0.95}
+overlaps: [0.0, 0.5, 0.75]
+records: {calibration: 400, test: 600}
+seeds: {calibration: 51001, test: 52001}
