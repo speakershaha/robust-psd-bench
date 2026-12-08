@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore five reproducible studies of burst interference, robust power spectral density estimates, and interval coverage.">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+  <title>robust-psd-bench · v0.5.0</title>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to results</a>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Research companion</p>
+      <h1>robust-psd-bench <span>· v0.5.0</span></h1>
+      <p class="lede">How burst placement shapes background power spectral density estimates, and how overlap and spectral smoothing affect confidence interval coverage.</p>
+      <nav class="hero-links" aria-label="Project resources">
+        <a href="https://github.com/speakershaha/robust-psd-bench">GitHub repository</a>
+        <a href="https://github.com/speakershaha/robust-psd-bench/blob/main/docs/REPORT.md">Empirical report</a>
+        <a href="https://github.com/speakershaha/robust-psd-bench/blob/main/docs/THEORY.md">Mathematical reference</a>
+        <a href="#reproduce">Data and reproduction</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <noscript><p class="notice">Enable JavaScript to load the archived results and use the interactive figures.</p></noscript>
+    <p class="notice" id="load-status" role="status">Loading archived study results…</p>
+    <div id="showcase" hidden>
+      <section aria-labelledby="findings-title">
+        <h2 id="findings-title">Five empirical findings</h2>
+        <div id="findings" class="findings"></div>
+      </section>
+      <section id="explore" aria-labelledby="explore-title">
+        <h2 id="explore-title">Explore the experiments</h2>
+        <div id="tabs" class="tabs" role="tablist" aria-labelledby="explore-title"></div>
+        <div id="panels"></div>
+      </section>
+      <section id="reproduce" aria-labelledby="reproduce-title">
+        <h2 id="reproduce-title">Data provenance and reproduction</h2>
+        <p>Run these commands from the repository root with the benchmark package installed. Choose fresh output directories for each run.</p>
+        <div id="runs" class="runs"></div>
+      </section>
+    </div>
+    <div id="clipboard-status" class="visually-hidden" role="status"></div>
+  </main>
+</body>
+</html>

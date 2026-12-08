@@ -5,6 +5,7 @@ English | [简体中文](README_CN.md)
 [![Benchmark checks](https://github.com/speakershaha/robust-psd-bench/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/speakershaha/robust-psd-bench/actions/workflows/ci.yml)
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
+[Interactive Showcase (GitHub Pages)](https://speakershaha.github.io/robust-psd-bench/)
 ## Five empirical studies
 
 - **M1 · Round-1 pilot.** At fixed duty and injection energy, fragmenting a 256-sample burst into single samples increased median-Welch band MAE by 3.8823 dB.
